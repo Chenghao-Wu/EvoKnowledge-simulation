@@ -51,3 +51,10 @@ Every change is a pull request; merging one approves it and publishes a new vers
 
 The automatic checks cover logic (OWL), shapes (SHACL), evidence records and competency questions. They cannot tell
 whether the science is right. An agent that proposes a change must not merge it.
+
+## Licence
+
+[CC BY 4.0](LICENSE): you may use, share and change this cartridge if you give credit. This does not cover
+
+- the ontology it is built on, which keeps [its own licence](ontology/imports/README.md);
+- the quotes from papers, whose rights stay with their authors and publishers.

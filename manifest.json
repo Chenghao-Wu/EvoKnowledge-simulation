@@ -151,7 +151,7 @@
   "protocol_version": "0.1",
   "provenance": {
     "built_by": "evoknowledge",
-    "license": "UNSPECIFIED",
+    "license": "CC-BY-4.0",
     "source": "evoknowledge init"
   },
   "publication_policy": "review_required",
