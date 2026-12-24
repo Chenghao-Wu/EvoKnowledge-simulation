@@ -1,8 +1,6 @@
 # Molecular simulation
 
-Simulation methods, models, force fields and parameters: an ontology built on ASMO, with terms and facts from 28 papers
-(2021-2026). It covers simulation only. Polymers are in
-[EvoKnowledge-polymer](https://github.com/Chenghao-Wu/EvoKnowledge-polymer).
+An ontology of molecular simulation: methods, models, force fields and parameters.
 
 This repository is a knowledge cartridge for [EvoKnowledge](https://github.com/Chenghao-Wu/EvoKnowledge): an ontology, facts
 and claims, each with the quote, page and paper it comes from.
@@ -32,9 +30,7 @@ reading and quote checking for that paper.
 
 ## Built on
 
-[ASMO 0.3.0](https://github.com/OCDO/asmo), the Atomistic Simulation Methods Ontology by A. Azocar Guzman and contributors
-(CC BY 4.0). Its terms keep their identifiers. [ontology/imports](ontology/imports/README.md) says what was taken and how to
-cite it.
+The Atomistic Simulation Methods Ontology (ASMO). [Credits and licence](ontology/imports/README.md).
 
 ## Change it
 
