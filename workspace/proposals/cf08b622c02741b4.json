@@ -1,0 +1,113 @@
+{
+  "alt_labels": [
+    "cAB",
+    "number of unlike neighbors"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "The integral of the radial distribution function up to its first peak, characterizing intermolecular contacts.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-04",
+      "document_sha256": "05696ef7e348f302a8ee491d61106df81f8fe124f9ca6a180c728ef68d5efa3a",
+      "evidence_id": "evidence:2044e1402f4543fd",
+      "page_number": 7,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we investigate the coordination number $c_{\\mathrm{inter}}$ which is defined as the integral over $g(r)$ from 0",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:c7cf949ec758456c",
+      "source_record": null,
+      "tree_node_id": "0005"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-08",
+      "document_sha256": "f862478faf5b37fb86301931a743c13ed463361f0aa064a268a8d6798be2af7f",
+      "evidence_id": "evidence:d7c3439615ff29fd",
+      "page_number": 11,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "It is integrated from 0 to $r_{c}$ to give the number of unlike neighbors $c_{\\mathrm{AB}}$",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:ef23f2533d494180",
+      "source_record": null,
+      "tree_node_id": "0007"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-11",
+      "document_sha256": "e38f99be277eba81e60551df1307e477771f6cce28944ea8e85e309db938e9fd",
+      "evidence_id": "evidence:dee0b9c7f2ed587a",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Structural properties, e.g., coordination number and pair distribution functions, of amorphous silicon nitride and SiBN materials simulated using this Tersoff potential",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:8c3ed0d1d07f4456",
+      "source_record": null,
+      "tree_node_id": "0005"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "coordination number",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:cf08b622c02741b4",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoordinationNumber",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

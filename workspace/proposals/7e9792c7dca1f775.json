@@ -1,0 +1,94 @@
+{
+  "alt_labels": [
+    "equivariant neural network potential"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A machine learning potential whose internal vectors and tensors rotate together with the atomic structure, so that the symmetries of space are kept exactly.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-23",
+      "document_sha256": "d13987971c0395c977addbf84c9f4fd060c8a27032c57dcf4f71315c650149ad",
+      "evidence_id": "evidence:917635bb2f773aff",
+      "page_number": 6,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "which work with highly expressive equivariant tensor representations of atomic environments and operate on them to preserve the proper symmetries",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:cff8addecd9e4621",
+      "source_record": null,
+      "tree_node_id": "0011"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-13",
+      "document_sha256": "e9d87b24133b7d1087347d1463cc7226a2448071e7eee2b01c61355d1aa85d24",
+      "evidence_id": "evidence:013c00ac21b1f5b1",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "equivariant representations have been shown powerful in representing atomic environments",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:0b3e48f29bbe4258",
+      "source_record": null,
+      "tree_node_id": "0005"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "equivariant potential",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/MachineLearningPotential",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:7e9792c7dca1f775",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#EquivariantPotential",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

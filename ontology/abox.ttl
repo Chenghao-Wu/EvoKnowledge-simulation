@@ -1,3 +1,85 @@
+@prefix cmso: <http://purls.helmholtz-metadaten.de/cmso/> .
+@prefix ent: <https://w3id.org/evoknowledge/c/molecular-simulation/entity/> .
+@prefix ext: <https://w3id.org/evoknowledge/c/molecular-simulation/ext#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-# Domain ABox (instances and structured facts).
+ent:nanotube-confined-dpd-melt a cmso:ComputationalSample ;
+    rdfs:label "generic polymer melt confined by an array of nanotubes (DPD)" ;
+    ext:isSimulatedWith ent:dpd-polymer-model,
+        ent:ss-dpd-polymer-model .
+
+ent:unconfined-dpd-melt a cmso:ComputationalSample ;
+    rdfs:label "unconfined generic polymer melt (DPD)" ;
+    ext:isSimulatedWith ent:dpd-polymer-model,
+        ent:ss-dpd-polymer-model .
+
+<https://w3id.org/evoknowledge/c/polymers/entity/four-arm-symmetric-star-polystyrene-melt> rdfs:label "four-arm symmetric star polystyrene melt" ;
+    ext:isSimulatedWith ent:cg-star-polystyrene-model,
+        ent:hpf-star-polystyrene-model,
+        ent:ss-hpf-star-polystyrene-model .
+
+<https://w3id.org/evoknowledge/c/polymers/entity/linear-polystyrene-melt> rdfs:label "linear polystyrene melt" ;
+    ext:isSimulatedWith ent:cg-polystyrene-model,
+        ent:hpf-polystyrene-model,
+        ent:ss-hpf-linear-polystyrene-model .
+
+<https://w3id.org/evoknowledge/c/polymers/entity/matrix-free-pmma-pgn> rdfs:label "matrix-free PMMA-grafted nanoparticles" ;
+    ext:isSimulatedWith ent:cg-pmma-model,
+        ent:implicit-chain-particle-model .
+
+<https://w3id.org/evoknowledge/c/polymers/entity/three-arm-asymmetric-star-polystyrene-melt> rdfs:label "three-arm asymmetric star polystyrene melt" ;
+    ext:isSimulatedWith ent:cg-star-polystyrene-model,
+        ent:ss-hpf-star-polystyrene-model .
+
+ent:all-atom-pmma-model a ext:AllAtomModel ;
+    rdfs:label "all-atom PMMA model" .
+
+ent:hpf-polystyrene-model a ext:HybridParticleFieldMolecularDynamics ;
+    rdfs:label "hybrid particle-field model of linear polystyrene" ;
+    ext:isDerivedFrom ent:cg-polystyrene-model .
+
+ent:hpf-star-polystyrene-model a ext:HybridParticleFieldMolecularDynamics ;
+    rdfs:label "hybrid particle-field model of star polystyrene" ;
+    ext:isDerivedFrom ent:all-atom-polystyrene-model .
+
+ent:implicit-chain-particle-model a ext:CoarseGrainedModel ;
+    rdfs:label "implicit chain particle model" ;
+    skos:altLabel "ICPM" ;
+    ext:isDerivedFrom ent:cg-pmma-model .
+
+ent:ss-hpf-linear-polystyrene-model a ext:HybridParticleFieldMolecularDynamics,
+        ext:SlipSpringModel ;
+    rdfs:label "hybrid particle-field model of linear polystyrene with slip-springs" ;
+    skos:altLabel "SSPF" ;
+    ext:isDerivedFrom ent:cg-polystyrene-model .
+
+ent:cg-pmma-model a ext:CoarseGrainedModel ;
+    rdfs:label "coarse-grained PMMA model" ;
+    ext:isDerivedFrom ent:all-atom-pmma-model .
+
+ent:cg-star-polystyrene-model a ext:CoarseGrainedModel ;
+    rdfs:label "coarse-grained model of star polystyrene" ;
+    ext:isDerivedFrom ent:all-atom-polystyrene-model .
+
+ent:dpd-polymer-model a ext:DissipativeParticleDynamics ;
+    rdfs:label "bead-spring DPD model" .
+
+ent:ss-dpd-polymer-model a ext:DissipativeParticleDynamics,
+        ext:SlipSpringModel ;
+    rdfs:label "bead-spring DPD model with slip-springs" .
+
+ent:ss-hpf-star-polystyrene-model a ext:HybridParticleFieldMolecularDynamics,
+        ext:SlipSpringModel ;
+    rdfs:label "slip-spring hybrid particle-field model of star polystyrene" ;
+    skos:altLabel "SS-hPF" ;
+    ext:isDerivedFrom ent:all-atom-polystyrene-model .
+
+ent:cg-polystyrene-model a ext:CoarseGrainedModel ;
+    rdfs:label "coarse-grained polystyrene model" ;
+    skos:altLabel "CG-PS" ;
+    ext:isDerivedFrom ent:all-atom-polystyrene-model .
+
+ent:all-atom-polystyrene-model a ext:AllAtomModel ;
+    rdfs:label "all-atom polystyrene model" .
+

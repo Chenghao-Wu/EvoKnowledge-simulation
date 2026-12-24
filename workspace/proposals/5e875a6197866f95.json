@@ -1,0 +1,74 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "An analysis of entangled chains that fixes their ends and shortens their contours without letting them cross, which leaves the shortest paths between entanglements.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:0911d35f5cc0f6cd",
+      "page_number": 6,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "these algorithms construct primitive paths (PP) by fixing the chain ends in space and minimizing their contour-lengths without allowing chains to cross each other",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:86b25d3c2e544150",
+      "source_record": null,
+      "tree_node_id": "0013"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "primitive path analysis",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/ComputationalMethod",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:5e875a6197866f95",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PrimitivePathAnalysis",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

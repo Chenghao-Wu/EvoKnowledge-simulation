@@ -1,0 +1,72 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": null,
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": null,
+      "document_sha256": null,
+      "evidence_id": "evidence:f5634a192b00e518",
+      "page_number": null,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "kind": "record",
+        "record_iri": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty"
+      },
+      "source_read_id": null,
+      "source_record": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty",
+      "tree_node_id": null
+    }
+  ],
+  "evidence_ids": [],
+  "label": null,
+  "language": "en",
+  "operation": "add_subclass",
+  "parent_iri": "https://w3id.org/evoknowledge/core#Property",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:21b51eea499a0890",
+  "proposed_iri": null,
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "ASMO's calculated properties are quantities.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty"
+}

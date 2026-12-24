@@ -1,0 +1,94 @@
+{
+  "alt_labels": [
+    "GNN potential"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A machine learning potential that treats atoms as the nodes and their neighbour relations as the edges of a graph, and learns the energy by passing information along the edges.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-23",
+      "document_sha256": "d13987971c0395c977addbf84c9f4fd060c8a27032c57dcf4f71315c650149ad",
+      "evidence_id": "evidence:848f4cff6bc420b2",
+      "page_number": 6,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "GNNs encode the features of atoms and bonds through a learned mapping to embedded features",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:cff8addecd9e4621",
+      "source_record": null,
+      "tree_node_id": "0011"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-14",
+      "document_sha256": "36f54db3ea77db819afeed2c484ec0eee3d5ce198ca3018701a391732786e2e6",
+      "evidence_id": "evidence:1c12ed67fc805d4d",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "these methods utilize neural network (NN) potentials based on graph neural networks",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:8d58c766d112421f",
+      "source_record": null,
+      "tree_node_id": "0005"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "graph neural network potential",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/MachineLearningPotential",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:426034893b9f8309",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#GraphNeuralNetworkPotential",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

@@ -1,0 +1,94 @@
+{
+  "alt_labels": [
+    "IBI"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A coarse-graining method that adjusts the interactions of a coarse-grained model step by step until it reproduces the structural distributions of a more detailed reference model.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-02",
+      "document_sha256": "989cafdf8cd71a381a5218155dd025aaf1d5447c9a2ef850aa2a4d04edd8a62d",
+      "evidence_id": "evidence:31dfbb05db97e1e5",
+      "page_number": 1,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "derive CG force-fields by performing inversions of target AA probability distributions, such as iterative Boltzmann inversion (IBI)",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:81826736334c4be0",
+      "source_record": null,
+      "tree_node_id": "0002"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-10",
+      "document_sha256": "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0",
+      "evidence_id": "evidence:0d2792cb447a657c",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "the CG bonded potentials are obtained via iterative Boltzmann inversion to match the target distributions",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:a0d595cb6a244977",
+      "source_record": null,
+      "tree_node_id": "0003"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "iterative Boltzmann inversion",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/ComputationalMethod",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:2c472af1ab16f97a",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#IterativeBoltzmannInversion",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

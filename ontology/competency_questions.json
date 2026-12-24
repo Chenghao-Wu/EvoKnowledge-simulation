@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "model-families",
+    "min_rows": 2,
+    "question": "Which models are both slip-spring models and hybrid particle-field models?",
+    "sparql": "PREFIX ext: <https://w3id.org/evoknowledge/c/molecular-simulation/ext#>\nSELECT DISTINCT ?m WHERE { ?m a ext:SlipSpringModel , ext:HybridParticleFieldMolecularDynamics }"
+  },
+  {
+    "id": "systems-by-method",
+    "min_rows": 3,
+    "question": "Which systems were simulated with a method derived from molecular dynamics?",
+    "sparql": "PREFIX asmo: <https://purls.helmholtz-metadaten.de/asmo/>\nPREFIX ext: <https://w3id.org/evoknowledge/c/molecular-simulation/ext#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?system WHERE { ?system ext:isSimulatedWith/rdf:type/rdfs:subClassOf* asmo:MolecularDynamics }"
+  },
+  {
+    "id": "from-all-atom",
+    "min_rows": 6,
+    "question": "Which models go back to an all-atom model, directly or through another model?",
+    "sparql": "PREFIX ext: <https://w3id.org/evoknowledge/c/molecular-simulation/ext#>\nSELECT DISTINCT ?m WHERE { ?m ext:isDerivedFrom+/a ext:AllAtomModel }"
+  },
+  {
+    "id": "potentials",
+    "min_rows": 11,
+    "question": "Which kinds of interatomic potential are there?",
+    "sparql": "PREFIX asmo: <https://purls.helmholtz-metadaten.de/asmo/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?p WHERE { ?p rdfs:subClassOf+ asmo:InteratomicPotential }"
+  },
+  {
+    "id": "thermostats",
+    "min_rows": 6,
+    "question": "Which thermostats are there?",
+    "sparql": "PREFIX asmo: <https://purls.helmholtz-metadaten.de/asmo/>\nSELECT DISTINCT ?t WHERE { ?t a asmo:Thermostat }"
+  },
+  {
+    "id": "quantities",
+    "min_rows": 24,
+    "question": "Which quantities can be calculated from a simulation?",
+    "sparql": "PREFIX asmo: <https://purls.helmholtz-metadaten.de/asmo/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?q WHERE { ?q rdfs:subClassOf+ asmo:CalculatedProperty }"
+  }
+]

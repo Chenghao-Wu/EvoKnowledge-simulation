@@ -1,0 +1,114 @@
+{
+  "alt_labels": [
+    "DPD",
+    "DPD model",
+    "DPD simulation"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A mesoscopic simulation method with soft conservative, dissipative, and random forces between coarse beads.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:f77d8655d739aca1",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "proposed models incorporating the slip-springs with DPD simulations",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:78798e5919014ff8",
+      "source_record": null,
+      "tree_node_id": "0007"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-05",
+      "document_sha256": "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206",
+      "evidence_id": "evidence:30c20c7c7fcfadad",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "dissipative-particle dynamics (DPD) [1], a very coarse-grained particle model with one bead representing a substantial fraction of a real polymer chain",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:c3b61b6266af46dd",
+      "source_record": null,
+      "tree_node_id": "0009"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-08",
+      "document_sha256": "f862478faf5b37fb86301931a743c13ed463361f0aa064a268a8d6798be2af7f",
+      "evidence_id": "evidence:faf3d86a757b2f13",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we employ a relatively cheap computer simulation method, dissipative particle dynamics $(\\mathrm{DPD})^{29}$",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:abc75ae2e5bc4eeb",
+      "source_record": null,
+      "tree_node_id": "0001"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "dissipative particle dynamics",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/ComputationalMethod",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:8c66df95cf26c636",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#DissipativeParticleDynamics",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

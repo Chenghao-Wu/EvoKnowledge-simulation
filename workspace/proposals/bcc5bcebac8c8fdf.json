@@ -1,0 +1,92 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A simulation whose results can be differentiated with respect to the parameters of its model, so that these can be fitted to target observables by gradient descent.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-13",
+      "document_sha256": "e9d87b24133b7d1087347d1463cc7226a2448071e7eee2b01c61355d1aa85d24",
+      "evidence_id": "evidence:53deb8792d3a399b",
+      "page_number": 13,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "offer a principled way of learning the force field by directly training the simulation process",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:cf2bfbe0ad8147a2",
+      "source_record": null,
+      "tree_node_id": "0011"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-17",
+      "document_sha256": "671c92a2ac0e8022f8be20ebaa488ae3067fa7d144c8490a6cda4c2bb59ded65",
+      "evidence_id": "evidence:9c4530f8c899c1f1",
+      "page_number": 1,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "differentiable coarse-graining (DiffCG), which combines multiobjective optimization and differentiable simulation",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:23f41757fdd14f01",
+      "source_record": null,
+      "tree_node_id": "0002"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "differentiable simulation",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/ComputationalMethod",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:bcc5bcebac8c8fdf",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#DifferentiableSimulation",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

@@ -1,0 +1,17 @@
+{
+  "base_version": "0.1.0",
+  "kind": "ontology",
+  "merged": {
+    "axioms_left_out": 0,
+    "classes": 107,
+    "id": "asmo",
+    "ontology_version": "0.2.0",
+    "sha256": "c53f4d442bdd5a4e54fe998ffcefcae287ff2e903424b154c90f1935ce897806",
+    "terms": 228,
+    "version": "0.3.0"
+  },
+  "published_at": "2026-12-25T01:05:44+11:00",
+  "status": "superseded",
+  "superseded_by": "0.3.0",
+  "version": "0.2.0"
+}

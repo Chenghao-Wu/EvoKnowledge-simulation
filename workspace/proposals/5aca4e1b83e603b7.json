@@ -1,0 +1,110 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": null,
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-16",
+      "document_sha256": "f5196eee100bfb720bae6347a47920647f04d808dd83ec201aa275e4879e388c",
+      "evidence_id": "evidence:1baad026d247f77a",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "展现出了机器学习势能 （machine-learning force-field，MLFF）的优势与潜在的应用前景",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:93feb705be514f89",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-17",
+      "document_sha256": "671c92a2ac0e8022f8be20ebaa488ae3067fa7d144c8490a6cda4c2bb59ded65",
+      "evidence_id": "evidence:c87843a2dc363d34",
+      "page_number": 11,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Recent breakthroughs in machine-learning force fields (MLFF) hold great promise as a viable approach",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:fe582bfb241846b8",
+      "source_record": null,
+      "tree_node_id": "0007"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-22",
+      "document_sha256": "f2b1c0a22227cc304b4f6581612fb11ec6add7949168f3b1558768c9d2ca4399",
+      "evidence_id": "evidence:e9e01e739944bc54",
+      "page_number": 8,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Recent advances in machine learning force fields (MLFF) present a promising approach to address these challenges",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:2d7f0b8222be4582",
+      "source_record": null,
+      "tree_node_id": "0007"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "MLFF",
+  "language": "en",
+  "operation": "add_label",
+  "parent_iri": null,
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:5aca4e1b83e603b7",
+  "proposed_iri": null,
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": "https://purls.helmholtz-metadaten.de/asmo/MachineLearningPotential"
+}

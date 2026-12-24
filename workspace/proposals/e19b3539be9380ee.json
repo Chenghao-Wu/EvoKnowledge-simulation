@@ -1,0 +1,116 @@
+{
+  "alt_labels": [
+    "CG",
+    "CG model",
+    "coarse-grained",
+    "coarse-graining",
+    "coarse-graining method"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A simplified polymer representation in which groups of atoms are merged into effective beads to access longer length and time scales.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-02",
+      "document_sha256": "989cafdf8cd71a381a5218155dd025aaf1d5447c9a2ef850aa2a4d04edd8a62d",
+      "evidence_id": "evidence:3e6fa6e20c1d529d",
+      "page_number": 1,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "the atomistic-derived coarse-grained (CG) models",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:81826736334c4be0",
+      "source_record": null,
+      "tree_node_id": "0002"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-10",
+      "document_sha256": "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0",
+      "evidence_id": "evidence:545ed47b06e068e1",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "coarse-grained (CG) polymer models, in which several atoms are lumped into a single CG bead",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:8eef031bff054c54",
+      "source_record": null,
+      "tree_node_id": "0003"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-16",
+      "document_sha256": "f5196eee100bfb720bae6347a47920647f04d808dd83ec201aa275e4879e388c",
+      "evidence_id": "evidence:4a67831d6728e86b",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "粗粒化 CG 是多尺度模拟中最重要的概念之一，CG模型也是化学化工领域模拟的重要的组成部分",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:16fbd1ba221446b0",
+      "source_record": null,
+      "tree_node_id": "0006"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "coarse-grained model",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/core#Method",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:e19b3539be9380ee",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

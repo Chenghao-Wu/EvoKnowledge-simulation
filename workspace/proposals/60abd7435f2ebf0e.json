@@ -1,0 +1,94 @@
+{
+  "alt_labels": [
+    "is coarse-grained from"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "Links a coarse-grained model to the more detailed model from which its interactions were obtained.",
+  "domain_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel",
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-02",
+      "document_sha256": "989cafdf8cd71a381a5218155dd025aaf1d5447c9a2ef850aa2a4d04edd8a62d",
+      "evidence_id": "evidence:7a03d6839b45595f",
+      "page_number": 5,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Specifically, the CG-bonded interactions, that is, bonds, angles, and dihedrals, are derived by preserving their probability distribution functions of all-atomistic references using the IBI method.",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:f346fb7006884c4b",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-10",
+      "document_sha256": "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0",
+      "evidence_id": "evidence:b26dedcc6e20c5de",
+      "page_number": 1,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "In the coarse-grained SS-hPF simulation of polymers, the bonded potentials are derived by iterative Boltzmann inversion from the underlying fine-grained model.",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:ea0ae5faef404ae2",
+      "source_record": null,
+      "tree_node_id": "0002"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "is derived from",
+  "language": "en",
+  "operation": "add_object_property",
+  "parent_iri": null,
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:60abd7435f2ebf0e",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom",
+  "published_in": "0.3.0",
+  "range_iri": "https://w3id.org/evoknowledge/core#Method",
+  "rationale": "As reviewed in the polymers cartridge.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

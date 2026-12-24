@@ -1,7 +1,1704 @@
+@prefix asmo: <https://purls.helmholtz-metadaten.de/asmo/> .
+@prefix cmso: <http://purls.helmholtz-metadaten.de/cmso/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix evo: <https://w3id.org/evoknowledge/core#> .
+@prefix ext: <https://w3id.org/evoknowledge/c/molecular-simulation/ext#> .
+@prefix mdo: <https://w3id.org/mdo/calculation/> .
+@prefix ns1: <http://purl.obolibrary.org/obo/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:IAO_0000111 a owl:AnnotationProperty .
+
+ns1:IAO_0000112 a owl:AnnotationProperty .
+
+ns1:IAO_0000114 a owl:AnnotationProperty .
+
+ns1:IAO_0000115 a owl:AnnotationProperty ;
+    rdfs:label "definition"@en ;
+    ns1:IAO_0000111 "definition"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en ;
+    ns1:IAO_0000116 """2012-04-05: 
+Barry Smith
+
+The official OBI definition, explaining the meaning of a class or property: 'Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions'  is terrible.
+
+Can you fix to something like:
+
+A statement of necessary and sufficient conditions explaining the meaning of an expression referring to a class or property.
+
+Alan Ruttenberg
+
+Your proposed definition is a reasonable candidate, except that it is very common that necessary and sufficient conditions are not given. Mostly they are necessary, occasionally they are necessary and sufficient or just sufficient. Often they use terms that are not themselves defined and so they effectively can't be evaluated by those criteria. 
+
+On the specifics of the proposed definition:
+
+We don't have definitions of 'meaning' or 'expression' or 'property'. For 'reference' in the intended sense I think we use the term 'denotation'. For 'expression', I think we you mean symbol, or identifier. For 'meaning' it differs for class and property. For class we want documentation that let's the intended reader determine whether an entity is instance of the class, or not. For property we want documentation that let's the intended reader determine, given a pair of potential relata, whether the assertion that the relation holds is true. The 'intended reader' part suggests that we also specify who, we expect, would be able to understand the definition, and also generalizes over human and computer reader to include textual and logical definition. 
+
+Personally, I am more comfortable weakening definition to documentation, with instructions as to what is desirable. 
+
+We also have the outstanding issue of how to aim different definitions to different audiences. A clinical audience reading chebi wants a different sort of definition documentation/definition from a chemistry trained audience, and similarly there is a need for a definition that is adequate for an ontologist to work with.  """@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl .
+
+ns1:IAO_0000116 a owl:AnnotationProperty .
+
+ns1:IAO_0000117 a owl:AnnotationProperty .
+
+ns1:IAO_0000119 a owl:AnnotationProperty ;
+    rdfs:label "definition source"@en ;
+    ns1:IAO_0000111 "definition source"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "Formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007"@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w"@en,
+        "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl .
+
+ns1:OBCS_0000221 a owl:AnnotationProperty ;
+    rdfs:label "mathematical formula"@en ;
+    ns1:IAO_0000112 """A normal distribution probability density function has a formula of:
+f(x) = 1/(√(2 π) σ) e^-((x - μ)^2/(2 σ^2))""" ;
+    ns1:IAO_0000115 "An annotation property that represents a mathematical formula." ;
+    ns1:IAO_0000117 "Asiyah Yu Lin, Jie Zheng, Yongqun He" .
+
+dcterms:abstract a owl:AnnotationProperty .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty ;
+    rdfs:label "Creator"@en-us ;
+    rdfs:comment "Examples of a Creator include a person, an organization, or a service. Typically, the name of a Creator should be used to indicate the entity."@en-us ;
+    rdfs:range dcterms:Agent ;
+    rdfs:subPropertyOf dc:creator,
+        dcterms:contributor ;
+    skos:definition "An entity primarily responsible for making the resource."@en-us .
+
+dcterms:description a owl:AnnotationProperty ;
+    rdfs:label "Description"@en-us ;
+    rdfs:comment "Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource."@en-us ;
+    rdfs:subPropertyOf dc:description ;
+    skos:definition "An account of the resource."@en-us .
+
+dcterms:issued a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty ;
+    rdfs:label "License"@en-us ;
+    rdfs:range dcterms:LicenseDocument ;
+    skos:definition "A legal document giving official permission to do something with the resource."@en-us .
+
+dcterms:modified a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty ;
+    rdfs:label "Title"@en-us ;
+    rdfs:subPropertyOf dc:title ;
+    skos:definition "A name given to the resource."@en-us ;
+    skos:note "In current practice, this term is used primarily with literal values; however, there are important uses with non-literal values as well. As of December 2007, the DCMI Usage Board is leaving this range unspecified pending an investigation of options."@en-us .
+
+<http://purl.org/ontology/bibo/doi> a owl:AnnotationProperty .
+
+cmso:hasVector a owl:ObjectProperty ;
+    rdfs:label "has vector" ;
+    ns1:IAO_0000115 "The relation between an entity and its vectors." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( cmso:SimulationCell asmo:SpatialTransformation ) ] ;
+    rdfs:range cmso:Vector .
+
+<http://qudt.org/schema/qudt/LatexString> a rdfs:Datatype .
+
+xsd:date a rdfs:Datatype .
+
+skos:altLabel a owl:AnnotationProperty ;
+    rdfs:label "alternative label"@en ;
+    rdfs:comment "The range of skos:altLabel is the class of RDF plain literals."@en,
+        "skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise disjoint properties."@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:subPropertyOf rdfs:label ;
+    skos:definition "An alternative lexical label for a resource."@en ;
+    skos:example "Acronyms, abbreviations, spelling variants, and irregular plural/singular forms may be included among the alternative labels for a concept. Mis-spelled terms are normally included as hidden labels (see skos:hiddenLabel)."@en .
+
+skos:definition a owl:AnnotationProperty ;
+    rdfs:label "definition"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:subPropertyOf skos:note ;
+    skos:definition "A statement or formal explanation of the meaning of a concept."@en .
+
+skos:example a owl:AnnotationProperty ;
+    rdfs:label "example"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:subPropertyOf skos:note ;
+    skos:definition "An example of the use of a concept."@en .
+
+skos:prefLabel a owl:AnnotationProperty ;
+    rdfs:label "preferred label"@en ;
+    rdfs:comment "A resource has no more than one value of skos:prefLabel per language tag, and no more than one value of skos:prefLabel without language tag."@en,
+        "The range of skos:prefLabel is the class of RDF plain literals."@en,
+        """skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise
+      disjoint properties."""@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:subPropertyOf rdfs:label ;
+    skos:definition "The preferred lexical label for a resource, in a given language."@en .
+
+prov:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:subClassOf prov:Agent ;
+    prov:category "expanded" ;
+    prov:component "agents-responsibility" ;
+    prov:definition "An organization is a social or legal institution such as a company, society, etc." ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-agent"^^xsd:anyURI ;
+    prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-types"^^xsd:anyURI .
+
+prov:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:subClassOf prov:Agent ;
+    prov:category "expanded" ;
+    prov:component "agents-responsibility" ;
+    prov:definition "Person agents are people."@en ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-agent"^^xsd:anyURI ;
+    prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-types"^^xsd:anyURI .
+
+prov:SoftwareAgent a owl:Class ;
+    rdfs:label "SoftwareAgent" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:subClassOf prov:Agent ;
+    prov:category "expanded" ;
+    prov:component "agents-responsibility" ;
+    prov:definition "A software agent is running software."@en ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-agent"^^xsd:anyURI ;
+    prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-types"^^xsd:anyURI .
+
+prov:actedOnBehalfOf a owl:ObjectProperty ;
+    rdfs:label "actedOnBehalfOf" ;
+    rdfs:comment "An object property to express the accountability of an agent towards another agent. The subordinate agent acted on behalf of the responsible agent in an actual activity. "@en ;
+    rdfs:domain prov:Agent ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "agents-responsibility" ;
+    prov:inverse "hadDelegate" ;
+    prov:qualifiedForm prov:Delegation,
+        prov:qualifiedDelegation .
+
+prov:category a owl:AnnotationProperty .
+
+prov:component a owl:AnnotationProperty .
+
+prov:constraints a owl:AnnotationProperty .
+
+prov:definition a owl:AnnotationProperty .
+
+prov:dm a owl:AnnotationProperty .
+
+prov:editorialNote a owl:AnnotationProperty .
+
+prov:endedAtTime a owl:DatatypeProperty ;
+    rdfs:label "endedAtTime" ;
+    rdfs:comment "The time at which an activity ended. See also prov:startedAtTime."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range xsd:dateTime ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:editorialNote "It is the intent that the property chain holds: (prov:qualifiedEnd o prov:atTime) rdfs:subPropertyOf prov:endedAtTime."@en ;
+    prov:qualifiedForm prov:End,
+        prov:atTime .
+
+prov:generated a owl:ObjectProperty ;
+    rdfs:label "generated" ;
+    rdfs:domain prov:Activity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf prov:influenced ;
+    owl:inverseOf prov:wasGeneratedBy ;
+    prov:category "expanded" ;
+    prov:component "entities-activities" ;
+    prov:editorialNote "prov:generated is one of few inverse property defined, to allow Activity-oriented assertions in addition to Entity-oriented assertions."@en ;
+    prov:inverse "wasGeneratedBy" ;
+    prov:sharesDefinitionWith prov:Generation .
+
+prov:inverse a owl:AnnotationProperty .
+
+prov:n a owl:AnnotationProperty .
+
+prov:qualifiedForm a owl:AnnotationProperty .
+
+prov:sharesDefinitionWith a owl:AnnotationProperty .
+
+prov:startedAtTime a owl:DatatypeProperty ;
+    rdfs:label "startedAtTime" ;
+    rdfs:comment "The time at which an activity started. See also prov:endedAtTime."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range xsd:dateTime ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:editorialNote "It is the intent that the property chain holds: (prov:qualifiedStart o prov:atTime) rdfs:subPropertyOf prov:startedAtTime."@en ;
+    prov:qualifiedForm prov:Start,
+        prov:atTime .
+
+prov:used a owl:ObjectProperty ;
+    rdfs:label "used" ;
+    rdfs:comment "A prov:Entity that was used by this prov:Activity. For example, :baking prov:used :spoon, :egg, :oven ."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:inverse "wasUsedBy" ;
+    prov:qualifiedForm prov:Usage,
+        prov:qualifiedUsage .
+
+prov:wasAssociatedWith a owl:ObjectProperty ;
+    rdfs:label "wasAssociatedWith" ;
+    rdfs:comment "An prov:Agent that had some (unspecified) responsibility for the occurrence of this prov:Activity."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "agents-responsibility" ;
+    prov:inverse "wasAssociateFor" ;
+    prov:qualifiedForm prov:Association,
+        prov:qualifiedAssociation .
+
+prov:wasInformedBy a owl:ObjectProperty ;
+    rdfs:label "wasInformedBy" ;
+    rdfs:comment "An activity a2 is dependent on or informed by another activity a1, by way of some unspecified entity that is generated by a1 and used by a2."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Activity ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:inverse "informed" ;
+    prov:qualifiedForm prov:Communication,
+        prov:qualifiedCommunication .
+
+asmo:ANNNImodel a owl:Class ;
+    rdfs:label "ANNNI Model" ;
+    ns1:IAO_0000115 "The axial next-nearest neighbor Ising (ANNNI) model is a variant of the Ising model used to describe the behavior of magnetic materials. The ANNNI model includes interactions between next-nearest neighbors along one of the crystallographic axes of the lattice, in addition to the nearest-neighbor interactions considered in the standard Ising model." ;
+    ns1:IAO_0000119 "https://doi.org/10.1098/rspa.2020.0319"^^xsd:anyURI ;
+    rdfs:comment "In the simplest case of the comparison in stability of fcc versus hcp lattices, fcc corresponds to the ‘ferromagnetic’ arrangement of spins and is stable in the Ising model for J > 0; and hcp is represented by ‘antiferromagnetic’ spin arrangement and is stable if J < 0." ;
+    rdfs:subClassOf asmo:SimulationAlgorithm ;
+    skos:altLabel "Axial Next-Nearest-Neighbour Ising Model" .
+
+asmo:AbInitioMolecularDynamics a owl:Class ;
+    rdfs:label "Ab Initio Molecular Dynamics" ;
+    ns1:IAO_0000115 "Ab Initio Molecular Dynamics is a computational method where finite-temperature dynamical trajectories are generated by using forces obtained directly from electronic structure calculations performed ‘‘on the fly’’ as the simulation proceeds." ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "AIMD",
+        "Ab initio MD" .
+
+asmo:AddAtom a owl:NamedIndividual,
+        asmo:PointDefectCreation ;
+    rdfs:label "Add Atom" ;
+    ns1:IAO_0000115 "Substitution of an atom to create an impurity." .
+
+asmo:AndersenBarostat a owl:NamedIndividual,
+        asmo:Barostat ;
+    rdfs:label "Andersen Barostat" ;
+    ns1:IAO_0000115 "The Andersen barostat is a barostat method that couples the system to a pressure bath by introducing an extra degree of freedom (a \"piston\") to adjust the simulation box volume isotropically." .
+
+asmo:AndersenThermostat a owl:NamedIndividual,
+        asmo:Thermostat ;
+    rdfs:label "Andersen Thermostat" ;
+    ns1:IAO_0000115 "The Andersen thermostat is a stochastic thermostat method that maintains the system's temperature by simulating random collisions with a fictitious heat bath. During these collisions, the momentum of randomly selected particles is instantaneously reassigned according to the Boltzmann distribution at the target temperature, controlled by a collision frequency parameter. This approach introduces temperature fluctuations while ensuring thermal equilibrium with the desired temperature." ;
+    ns1:IAO_0000119 "https://doi.org/10.1063/1.439486"^^xsd:anyURI .
+
+asmo:AtomicPositionRelaxation a owl:NamedIndividual,
+        asmo:RelaxationDOF ;
+    rdfs:label "Atomic Position Relaxation" ;
+    ns1:IAO_0000115 "Atomic positions are allowed to change in the calculation." .
+
+asmo:BerendsenBarostat a owl:NamedIndividual,
+        asmo:Barostat ;
+    rdfs:label "Berendsen Barostat" ;
+    ns1:IAO_0000115 "The Berendsen barostat is a barostat method that controls system pressure by scaling the simulation box volume (and thus atomic coordinates) based on the difference between current and target pressures. It weakly couples the system to an external pressure bath for smooth equilibration." .
+
+asmo:BerendsenThermostat a owl:NamedIndividual,
+        asmo:Thermostat ;
+    rdfs:label "Berendsen Thermostat" ;
+    ns1:IAO_0000115 "The Berendsen thermostat is a thermostat algorithm that adjusts the velocities of particles to control the system's temperature by rescaling them at each time step. It uses a damping parameter to determine how quickly the temperature approaches a desired value, allowing for a smooth temperature transition." ;
+    ns1:IAO_0000119 "https://doi.org/10.1007/978-94-009-6463-1_16"^^xsd:anyURI .
+
+asmo:BirchMurnaghan a owl:NamedIndividual,
+        asmo:EquationOfStateFit ;
+    rdfs:label "Birch-Murnaghan" ;
+    ns1:IAO_0000115 "Equation of state proposed by Albert Francis Birch in 1947, based on the Murnaghan equation." ;
+    ns1:IAO_0000119 "https://doi.org/10.1103/PhysRev.71.809"^^xsd:anyURI,
+        "https://en.wikipedia.org/wiki/Birch%E2%80%93Murnaghan_equation_of_state"^^xsd:anyURI .
+
+asmo:BulkModulus a owl:Class ;
+    rdfs:label "Bulk Modulus" ;
+    ns1:IAO_0000115 "Bulk modulus is a property that quantifies a material's resistance to uniform compression." ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "B",
+        "K" .
+
+asmo:BussiDonadioParrinello a owl:NamedIndividual,
+        asmo:Thermostat ;
+    rdfs:label "Bussi-Donadio-Parrinello" ;
+    ns1:IAO_0000115 "The Bussi-Donadio-Parrinello (BDP) thermostat, also known as canonical sampling through velocity rescaling (CSVR), is a thermostat algorithm designed to maintain a constant temperature while ensuring proper sampling of the canonical ensemble. This method extends the Berendsen thermostat by stochastically rescaling the velocities of particles, allowing the kinetic energy to fluctuate around a target value derived from the canonical equilibrium distribution." ;
+    ns1:IAO_0000119 "https://doi.org/10.1063/1.2408420"^^xsd:anyURI .
+
+asmo:CanonicalEnsemble a owl:NamedIndividual,
+        asmo:StatisticalEnsemble ;
+    rdfs:label "Canonical Ensemble" ;
+    ns1:IAO_0000115 "In the canonical ensemble the temperature, volume, and the number of particles of every species are kept constant." ;
+    ns1:IAO_0000119 "ISBN-13: 978-0323902922" ;
+    skos:altLabel "NVT ensemble" .
+
+asmo:CellShapeRelaxation a owl:NamedIndividual,
+        asmo:RelaxationDOF ;
+    rdfs:label "Cell Shape Relaxation" ;
+    ns1:IAO_0000115 "Cell shape is allowed to change in the calculation." .
+
+asmo:CellVolumeRelaxation a owl:NamedIndividual,
+        asmo:RelaxationDOF ;
+    rdfs:label "Cell Volume Relaxation" ;
+    ns1:IAO_0000115 "Cell volume is allowed to change in the calculation." .
+
+asmo:CompressionTest a owl:Class ;
+    rdfs:label "Compression Test" ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+asmo:DeleteAtom a owl:NamedIndividual,
+        asmo:PointDefectCreation ;
+    rdfs:label "Delete Atom" ;
+    ns1:IAO_0000115 "Deletion of an atom to create a vacancy." .
+
+asmo:ElasticConstant a owl:Class ;
+    rdfs:label "Elastic Constant" ;
+    rdfs:subClassOf asmo:CalculatedProperty .
+
+asmo:ElasticTensor a owl:Class ;
+    rdfs:label "Elastic Tensor" ;
+    rdfs:subClassOf asmo:CalculatedProperty .
+
+asmo:EmbeddedAtomModel a owl:Class ;
+    rdfs:label "Embedded Atom Model" ;
+    ns1:IAO_0000115 "Embedded Atom Model is a many-body interatomic potential which contains two contributions to the potential energy: the embedding term, which describes the energy required to embed an atom into an electron cloud, and the pair-wise interaction." ;
+    ns1:IAO_0000119 "https://doi.org/10.1103/PhysRevLett.50.1285"^^xsd:anyURI ;
+    ns1:OBCS_0000221 "E(r) = \\sum_i F_i (\\rho_i(r_i)) + 1/2 \\sum_{i,j} \\varphi(r_{i,j})" ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:altLabel "EAM" .
+
+asmo:EnergyCutoff a owl:Class ;
+    rdfs:label "Energy Cutoff" ;
+    ns1:IAO_0000115 "Energy cutoff is the input parameter that defines the maximum kinetic energy of plane waves included in the basis set for electronic structure calculations." ;
+    rdfs:subClassOf asmo:InputParameter .
+
+asmo:ExplicitKPointMesh a owl:NamedIndividual,
+        asmo:KPointMesh ;
+    rdfs:label "Explicit KPoint Mesh" ;
+    ns1:IAO_0000115 "An explicit k-point mesh refers to an input where the software will use exactly the points provided." .
+
+asmo:FlowStress a owl:Class ;
+    rdfs:label "Flow Stress" ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Stress .
+
+asmo:Force a owl:Class ;
+    rdfs:label "Force" ;
+    ns1:IAO_0000115 "Force is a physical quantity that represents an interaction that causes mass to accelerate. It is a vector quantity, having both magnitude and direction." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.F02480"^^xsd:anyURI ;
+    ns1:OBCS_0000221 "F = ma" ;
+    rdfs:comment "According to Newton's second law of motion, force is the product of mass and acceleration (F = ma)." ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Force"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/FORC"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "F" .
+
+asmo:FormationEnergy a owl:Class ;
+    rdfs:label "Formation Energy" ;
+    ns1:IAO_0000115 "Formation energy is a property that quantifies the energy required to create a defect, molecule, or material from its constituent atoms or molecules in their standard states." ;
+    rdfs:comment "It is typically calculated as the difference between the total energy of the system containing the defect or structure and the total energy of the isolated constituent atoms or molecules." ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Energy .
+
+asmo:FreeEnergyCalculation a owl:Class ;
+    rdfs:label "Free Energy Calculation" ;
+    ns1:IAO_0000115 "Free energy calculation is an activity where the thermodynamic free energy of a system is computed, often under specific conditions such as constant temperature and pressure, to determine system stability or phase transitions." ;
+    rdfs:subClassOf asmo:Simulation .
+
+asmo:GammaCenteredKPointMesh a owl:NamedIndividual,
+        asmo:KPointMesh ;
+    rdfs:label "Gamma-Centered KPoint Mesh" ;
+    ns1:IAO_0000115 "A gamma-centered k-point mesh refers to a grid where the k-points are arranged symmetrically around the Gamma point (k = 0)." .
+
+asmo:GibbsFreeEnergy a owl:Class ;
+    rdfs:label "Gibbs Free Energy" ;
+    ns1:IAO_0000115 "Gibbs free energy is a thermodynamic potential that measures the maximum amount of work that may be performed by a thermodynamically closed system at constant temperature and pressure." ;
+    ns1:OBCS_0000221 "G=H-TS" ;
+    rdfs:subClassOf asmo:ThermodynamicFreeEnergy ;
+    skos:altLabel "G" .
+
+asmo:GrandCanonicalEnsemble a owl:NamedIndividual,
+        asmo:StatisticalEnsemble ;
+    rdfs:label "Grand Canonical Ensemble" ;
+    ns1:IAO_0000115 "In the grand canonical ensemble the temperature, volume, and the chemical potential are kept constant." ;
+    ns1:IAO_0000119 "ISBN-13: 978-0323902922" ;
+    skos:altLabel "µVT ensemble" .
+
+asmo:HelmholtzFreeEnergy a owl:Class ;
+    rdfs:label "Helmholtz Free Energy" ;
+    ns1:IAO_0000115 "Helmholtz free energy is a thermodynamic potential that measures the useful work obtainable from a closed thermodynamic system at a constant temperature." ;
+    ns1:OBCS_0000221 "F = U-TS" ;
+    rdfs:subClassOf asmo:ThermodynamicFreeEnergy ;
+    skos:altLabel "F" .
+
+asmo:IsoenthalpicIsobaricEnsemble a owl:NamedIndividual,
+        asmo:StatisticalEnsemble ;
+    rdfs:label "Isoenthalpic–Isobaric Ensemble" ;
+    ns1:IAO_0000115 "In the isoenthalpic-isobaric ensemble the enthalpy, pressure, and the number of particles of every species are kept constant." ;
+    ns1:IAO_0000119 "ISBN-13: 978-0323902922" ;
+    skos:altLabel "NPH ensemble" .
+
+asmo:IsothermalIsobaricEnsemble a owl:NamedIndividual,
+        asmo:StatisticalEnsemble ;
+    rdfs:label "Isothermal–Isobaric Ensemble" ;
+    ns1:IAO_0000115 "In the isothermal-isobaric ensemble the temperature, pressure, and the number of particles of every species are kept constant." ;
+    ns1:IAO_0000119 "ISBN-13: 978-0323902922" ;
+    skos:altLabel "NPT ensemble" .
+
+asmo:KineticEnergy a owl:Class ;
+    rdfs:label "Kinetic Energy" ;
+    ns1:IAO_0000115 "Kinetic energy is the energy due to motion." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.K03402"^^xsd:anyURI ;
+    ns1:OBCS_0000221 "E_k = (mv^2)/2" ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Energy .
+
+asmo:KineticMonteCarloMethod a owl:Class ;
+    rdfs:label "Kinetic Monte Carlo Method" ;
+    ns1:IAO_0000115 "Kinetic Monte Carlo Method is a variation of the Monte Carlo method, intended to simulate the time evolution of a process with known transition rates among states." ;
+    rdfs:subClassOf asmo:MonteCarloMethod ;
+    skos:altLabel "kMC" .
+
+asmo:Langevin a owl:NamedIndividual,
+        asmo:Thermostat ;
+    rdfs:label "Langevin" ;
+    ns1:IAO_0000115 "Langevin thermostat is a thermostat, which mimics the coupling of the system of interest to a thermal bath by modifying Newton's equations of motion in two ways: first, a ‘random force’ term is introduced: this is the stochastic element of the algorithm. Second, a deterministic ‘frictional force’ is added, proportional to particle velocities. The strength of these terms, and the prescribed temperature, are connected by the fluctuation–dissipation theorem." ;
+    ns1:IAO_0000119 "\"Computer Simulation of Liquids\", ISBN-13 : ‎978-0198556459" .
+
+asmo:Lennard-JonesPotential a owl:Class ;
+    rdfs:label "Lennard-Jones Potential" ;
+    ns1:IAO_0000115 "Lennard-Jones Potential is a general two-body interatomic potential, which separates the interaction between atoms into a repulsive part, r^(–n), and attractive part, r^(–m), with (n > m)." ;
+    ns1:IAO_0000119 "https://doi.org/10.1021/acs.jctc.4c00135"^^xsd:anyURI ;
+    ns1:OBCS_0000221 "E(r) = 4\\epsilon[(\\sigma/r)^{12}-(\\sigma/r)^{6}]" ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:altLabel "12-6 potential",
+        "LJ potential" .
+
+asmo:Mass a owl:Class ;
+    rdfs:label "Mass" ;
+    ns1:IAO_0000115 "Mass is a physical quantity that defines the amount of matter of a body. Mass is force divided by acceleration." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.M03709"^^xsd:anyURI ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Mass"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/MASS"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "m" .
+
+asmo:MicrocanonicalEnsemble a owl:NamedIndividual,
+        asmo:StatisticalEnsemble ;
+    rdfs:label "Microcanonical Ensemble" ;
+    ns1:IAO_0000115 "In the microcanonical ensemble the energy, volume, and the number of particles of every species are kept constant." ;
+    ns1:IAO_0000119 "ISBN-13: 978-0323902922" ;
+    skos:altLabel "NVE ensemble" .
+
+asmo:ModifiedEmbeddedAtomModel a owl:Class ;
+    rdfs:label "Modified Embedded Atom Model" ;
+    ns1:IAO_0000115 "Modified Embedded Atom Model is an interatomic potential which extends EAM to include angular forces." ;
+    ns1:IAO_0000119 "https://doi.org/10.1103/PhysRevB.46.2727"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:altLabel "MEAM" .
+
+asmo:MolecularStatics a owl:Class ;
+    rdfs:label "Molecular Statics" ;
+    ns1:IAO_0000115 "Molecular statics is a computational method that uses a constrained optimization technique to minimize the energy of the system at the atomic level. It is usually employed within a Molecular Dynamics framework." ;
+    rdfs:seeAlso asmo:MolecularDynamics ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "MS" .
+
+asmo:MonkhorstPackKPointMesh a owl:NamedIndividual,
+        asmo:KPointMesh ;
+    rdfs:label "Monkhorst Pack KPoint Mesh" ;
+    ns1:IAO_0000115 "A Monkhorst-Pack k-point mesh refers to a regular grid of k-points for sampling the Brillouin zone." .
+
+asmo:Murnaghan a owl:NamedIndividual,
+        asmo:EquationOfStateFit ;
+    rdfs:label "Murnaghan" ;
+    ns1:IAO_0000115 "Equation of state proposed by Francis D. Murnaghan in 1944. The Murnaghan equation is derived, under certain assumptions, from the equations of continuum mechanics. It involves two adjustable parameters: the modulus of incompressibility K0 and its first derivative with respect to the pressure, K′0, both measured at ambient pressure." ;
+    ns1:IAO_0000119 "https://en.wikipedia.org/wiki/Murnaghan_equation_of_state"^^xsd:anyURI,
+        "\"Finite Deformation of an Elastic Solid\", Applied mathematics series, ISSN 0272-1643" .
+
+asmo:Nanoindentation a owl:Class ;
+    rdfs:label "Nanoindentation" ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+asmo:NoseHoover a owl:NamedIndividual,
+        asmo:Thermostat ;
+    rdfs:label "Nose-Hoover" ;
+    ns1:IAO_0000115 "The Nosé–Hoover thermostat is a deterministic algorithm for constant-temperature molecular dynamics simulations. Nosé–Hoover thermostat maintains constant-temperature condition (canonical ensemble) by connecting the system to a heat bath through an additional degree of freedom." ;
+    ns1:IAO_0000119 "https://doi.org/10.1063%2F1.447334"^^xsd:anyURI,
+        "https://doi.org/10.1103%2FPhysRevA.31.1695"^^xsd:anyURI .
+
+asmo:NumberOfIonicSteps a owl:Class ;
+    rdfs:label "Number Of Ionic Steps" ;
+    ns1:IAO_0000115 "Number of ionic steps is a simulation parameter that refers to the total iterations performed in a simulation to update atomic positions based on forces until convergence is reached." ;
+    rdfs:subClassOf asmo:InputParameter,
+        asmo:OutputParameter .
+
+asmo:ParrinelloRahman a owl:NamedIndividual,
+        asmo:Barostat ;
+    rdfs:label "Parrinello-Rahman" ;
+    ns1:IAO_0000115 "The Parrinello-Rahman barostat is a barostat method that controls system pressure by allowing both the volume and shape of the simulation box to fluctuate." .
+
+asmo:PeriodicityInXdirection a owl:NamedIndividual,
+        asmo:PeriodicBoundaryCondition ;
+    rdfs:label "Periodicity in X-direction" ;
+    ns1:IAO_0000115 "Input parameter defining whether periodicity in the X-axis of the simulation cell is enabled." ;
+    rdfs:comment "In most cases, it refers to the use of periodic boundary conditions in molecular dynamics." .
+
+asmo:PeriodicityInYdirection a owl:NamedIndividual,
+        asmo:PeriodicBoundaryCondition ;
+    rdfs:label "Periodicity in Y-direction" ;
+    ns1:IAO_0000115 "Input parameter defining whether periodicity in the Y-axis of the simulation cell is enabled." ;
+    rdfs:comment "In most cases, it refers to the use of periodic boundary conditions in molecular dynamics." .
+
+asmo:PeriodicityInZdirection a owl:NamedIndividual,
+        asmo:PeriodicBoundaryCondition ;
+    rdfs:label "Periodicity in Z-direction" ;
+    ns1:IAO_0000115 "Input parameter defining whether periodicity in the Z-axis of the simulation cell is enabled." ;
+    rdfs:comment "In most cases, it refers to the use of periodic boundary conditions in molecular dynamics." .
+
+asmo:PoissonsRatio a owl:Class ;
+    rdfs:label "Poisson's Ratio" ;
+    ns1:IAO_0000115 "Poisson's ratio is a dimensionless property that quantifies the Poisson effect, which describes the deformation (expansion or contraction) of a material in the direction perpendicular to the applied load. It is the ratio of the transverse strain to the axial strain in a material subjected to uniaxial stress." ;
+    ns1:OBCS_0000221 "ν = - transverse_strain / axial_strain" ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "ν" .
+
+asmo:PotentialEnergy a owl:Class ;
+    rdfs:label "Potential Energy" ;
+    ns1:IAO_0000115 "Potential energy is the energy of position or orientation in a field of force." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.P04778"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Energy .
+
+asmo:QuasiHarmonicApproximation a owl:Class ;
+    rdfs:label "Quasi-Harmonic Approximation" ;
+    ns1:IAO_0000115 "The Quasi-Harmonic Approximation (QHA) is a phonon-based model that extends the harmonic approximation by treating vibrational frequencies as volume-dependent, thereby accounting for thermal effects such as thermal expansion." ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+asmo:Rotation a owl:Class ;
+    rdfs:label "Rotation" ;
+    ns1:IAO_0000115 "Rotation is a type of spatial transformation described by the motion of an object around a point or axis." ;
+    rdfs:subClassOf asmo:SpatialTransformation .
+
+asmo:ShearModulus a owl:Class ;
+    rdfs:label "Shear Modulus" ;
+    ns1:IAO_0000115 "Shear modulus, also known as the modulus of rigidity, is a measure of a material's resistance to shear deformation. It is defined as the ratio of shear stress (force per unit area applied parallel to the surface) to shear strain in the linear elastic region of the material." ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "G",
+        "Modulus of rigidity" .
+
+asmo:SimulationCellLength a owl:Class ;
+    rdfs:label "Simulation Cell Length" ;
+    ns1:IAO_0000115 "The simulation cell length refers to the length (dimension) of the simulation cell or box." ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Length ;
+    skos:altLabel "Box Length" .
+
+asmo:SimulationCellVolume a owl:Class ;
+    rdfs:label "Simulation Cell Volume" ;
+    ns1:IAO_0000115 "The simulation cell volume refers to the volume of the simulation cell or box." ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Volume .
+
+asmo:SimulationRunTime a owl:Class ;
+    rdfs:label "Simulation Run Time" ;
+    ns1:IAO_0000115 "Simulation run time is the actual elapsed time taken to execute a simulation on a computing system." ;
+    rdfs:subClassOf asmo:Time .
+
+asmo:SimulationTime a owl:Class ;
+    rdfs:label "Simulation Time" ;
+    ns1:IAO_0000115 "Simulation time is the time that progresses within a simulation, independent of real-world time, used to model and analyze the simulated system's behavior." ;
+    rdfs:subClassOf asmo:Time .
+
+asmo:SpecificHeatCapacity a owl:Class ;
+    rdfs:label "Specific Heat Capacity" ;
+    rdfs:subClassOf asmo:CalculatedProperty .
+
+asmo:StillingerWeberPotential a owl:Class ;
+    rdfs:label "Stillinger-Weber Potential" ;
+    ns1:IAO_0000115 "Stillinger-Weber Potential is an interatomic potential comprising both two- and three-atom contributions to describe interactions in solid and liquid forms of Si (and other diamond structures)." ;
+    ns1:IAO_0000119 "https://doi.org/10.1103/PhysRevB.31.5262"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:InteratomicPotential .
+
+asmo:Strain a owl:Class ;
+    rdfs:subClassOf asmo:CalculatedProperty .
+
+asmo:StrainRate a owl:Class ;
+    rdfs:label "Strain Rate" ;
+    rdfs:subClassOf asmo:InputParameter ;
+    skos:definition "The rate of change of strain with respect to time during deformation."@en ;
+    evo:proposalId "onto-proposal:bec39dbf9bb0edff"^^xsd:string .
+
+asmo:SubstituteAtom a owl:NamedIndividual,
+        asmo:PointDefectCreation ;
+    rdfs:label "Substitute Atom" ;
+    ns1:IAO_0000115 "Substitution of an atom to create an impurity." .
+
+asmo:Temperature a owl:Class ;
+    rdfs:label "Temperature" ;
+    ns1:IAO_0000115 "Temperature is a physical quantity that expresses the average measure of the kinetic energy of a system of particles." ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Temperature"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "T" .
+
+asmo:Tensile_Test a owl:Class ;
+    rdfs:label "Tensile Test" ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+asmo:ThermalExpansionCoefficient a owl:Class ;
+    rdfs:label "Thermal Expansion Coefficient" ;
+    rdfs:subClassOf asmo:CalculatedProperty .
+
+asmo:ThermodynamicIntegration a owl:Class ;
+    rdfs:label "Thermodynamic Integration" ;
+    ns1:IAO_0000115 "Thermodynamic integration is a numerical method used to compute free energy differences between two states by integrating the average derivative of the system's energy with respect to a coupling parameter along a reversible path connecting the states." ;
+    rdfs:comment "It is commonly used in molecular simulations to calculate free energies of solvation, binding, or phase transitions." ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+asmo:ThirdOrderPolynomialFit a owl:NamedIndividual,
+        asmo:EquationOfStateFit ;
+    rdfs:label "Third-order polynomial fit" ;
+    ns1:IAO_0000115 "EOS calculation using a third-order polynomial fit." .
+
+asmo:TimeStep a owl:Class ;
+    rdfs:label "Time Step" ;
+    ns1:IAO_0000115 "Time step is an input parameter that indicates a discrete interval of simulated time used to update system state in molecular dynamics or other time-dependent simulations" ;
+    rdfs:subClassOf asmo:InputParameter .
+
+asmo:TotalEnergy a owl:Class ;
+    rdfs:label "Total Energy" ;
+    ns1:IAO_0000115 "In mechanics, it is the sum of potential energy and kinetic energy." ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Energy .
+
+asmo:TotalMagneticMoment a owl:Class ;
+    rdfs:label "Total Magnetic Moment" ;
+    ns1:IAO_0000115 "Total magnetic moment is a property that quantifies the overall strength and direction of the magnetic field produced by a system, calculated as the vector sum of all individual magnetic moments contributed by its atoms, ions, or molecules." ;
+    rdfs:subClassOf asmo:CalculatedProperty .
+
+asmo:Translation a owl:Class ;
+    rdfs:label "Translation" ;
+    ns1:IAO_0000115 "Translation is a type of spatial transformation described by the motion of every point of an object by the same distance in a given direction." ;
+    rdfs:subClassOf asmo:SpatialTransformation .
+
+asmo:VelocityRescaling a owl:NamedIndividual,
+        asmo:Thermostat ;
+    rdfs:label "Velocity Rescaling" ;
+    ns1:IAO_0000115 "Velocity rescaling is a simple thermostat method used in molecular dynamics simulations to maintain a constant temperature by adjusting particle velocities at each time step. It resets the temperature of a group of atoms by explicitly rescaling their velocities." .
+
+asmo:Vinet a owl:NamedIndividual,
+        asmo:EquationOfStateFit ;
+    rdfs:label "Vinet" ;
+    ns1:IAO_0000115 "Equation of state proposed by Pascal Vinet in 1987. It is a modification of the Birch–Murnaghan equation of state." ;
+    ns1:IAO_0000119 "https://doi.org/10.1103/PhysRevB.35.1945"^^xsd:anyURI,
+        "https://en.wikipedia.org/wiki/Rose%E2%80%93Vinet_equation_of_state"^^xsd:anyURI ;
+    skos:altLabel "Rose–Vinet"^^xsd:anyURI .
+
+asmo:VirialPressure a owl:Class ;
+    rdfs:label "Virial Pressure" ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Pressure .
+
+asmo:VolumeRange a owl:Class ;
+    rdfs:label "Volume Range" ;
+    ns1:IAO_0000115 "Volume range is an input parameter that indicates the predefined limits for the system's volume variation in a simulation." ;
+    rdfs:subClassOf asmo:InputParameter .
+
+asmo:YieldStress a owl:Class ;
+    rdfs:label "Yield Stress" ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Stress .
+
+asmo:YoungsModulus a owl:Class ;
+    rdfs:label "Young’s Modulus" ;
+    ns1:IAO_0000115 "Young's modulus is a property that quantifies the stiffness of a material, defined as the ratio of tensile stress (force per unit area) to tensile strain (proportional deformation in length) in the linear elastic region of a material's stress-strain curve." ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "E" .
+
+asmo:hasAddend a owl:DatatypeProperty ;
+    rdfs:label "has addend" ;
+    ns1:IAO_0000115 "A data property linking an addition with the addend value." ;
+    rdfs:domain asmo:Addition ;
+    rdfs:range xsd:float .
+
+asmo:hasBase a owl:DatatypeProperty ;
+    rdfs:label "has base" ;
+    ns1:IAO_0000115 "A data property linking an exponentiation operation with the base value." ;
+    rdfs:domain asmo:Exponentiation ;
+    rdfs:range xsd:float .
+
+asmo:hasCalculatedProperty a owl:ObjectProperty ;
+    rdfs:label "has calculated property" ;
+    ns1:IAO_0000115 "The relation between a computational sample and the calculated property." ;
+    rdfs:domain cmso:ComputationalSample ;
+    rdfs:range asmo:CalculatedProperty .
+
+asmo:hasComputationalMethod a owl:ObjectProperty ;
+    rdfs:label "has computational method" ;
+    ns1:IAO_0000115 "The relation between an activity and the type of computation method employed." ;
+    rdfs:domain prov:Activity ;
+    rdfs:range asmo:ComputationalMethod .
+
+asmo:hasDifference a owl:DatatypeProperty ;
+    rdfs:label "has difference" ;
+    ns1:IAO_0000115 "A data property linking a subtraction with the difference value." ;
+    rdfs:domain asmo:Subtraction ;
+    rdfs:range xsd:float .
+
+asmo:hasDividend a owl:DatatypeProperty ;
+    rdfs:label "has dividend" ;
+    ns1:IAO_0000115 "A data property linking a division with the dividend value." ;
+    rdfs:domain asmo:Division ;
+    rdfs:range xsd:float .
+
+asmo:hasDivisor a owl:DatatypeProperty ;
+    rdfs:label "has divisor" ;
+    ns1:IAO_0000115 "A data property linking a division with the divisor value." ;
+    rdfs:domain asmo:Division ;
+    rdfs:range xsd:float .
+
+asmo:hasExponent a owl:DatatypeProperty ;
+    rdfs:label "has exponent" ;
+    ns1:IAO_0000115 "A data property linking an exponentiation operation with the exponent value." ;
+    rdfs:domain asmo:Exponentiation ;
+    rdfs:range xsd:float .
+
+asmo:hasFactor a owl:DatatypeProperty ;
+    rdfs:label "has factor" ;
+    ns1:IAO_0000115 "A data property linking a multiplication with the factor value." ;
+    rdfs:domain asmo:Multiplication ;
+    rdfs:range xsd:float .
+
+asmo:hasInputParameter a owl:ObjectProperty ;
+    rdfs:label "has input parameter" ;
+    ns1:IAO_0000115 "The relation between a Simulation activity and the input parameters used." ;
+    rdfs:domain asmo:Simulation ;
+    rdfs:range asmo:InputParameter ;
+    rdfs:subPropertyOf asmo:hasSimulationParameter .
+
+asmo:hasInteratomicPotential a owl:ObjectProperty ;
+    rdfs:label "has interatomic potential" ;
+    ns1:IAO_0000115 "The relation between an activity and the interatomic potential used." ;
+    rdfs:domain prov:Activity ;
+    rdfs:range asmo:InteratomicPotential .
+
+asmo:hasMinuend a owl:DatatypeProperty ;
+    rdfs:label "has minuend" ;
+    ns1:IAO_0000115 "A data property linking a subtraction with the minuend value." ;
+    rdfs:domain asmo:Subtraction ;
+    rdfs:range xsd:float .
+
+asmo:hasOutputParameter a owl:ObjectProperty ;
+    rdfs:label "has output parameter" ;
+    ns1:IAO_0000115 "The relation between a Simulation activity and the output parameters used." ;
+    rdfs:domain asmo:Simulation ;
+    rdfs:range asmo:OutputParameter ;
+    rdfs:subPropertyOf asmo:hasSimulationParameter .
+
+asmo:hasProduct a owl:DatatypeProperty ;
+    rdfs:label "has product" ;
+    ns1:IAO_0000115 "A data property linking a multiplication with the product value." ;
+    rdfs:domain asmo:Multiplication ;
+    rdfs:range xsd:float .
+
+asmo:hasQuotient a owl:DatatypeProperty ;
+    rdfs:label "has quotient" ;
+    ns1:IAO_0000115 "A data property linking a division with the quotient value." ;
+    rdfs:domain asmo:Division ;
+    rdfs:range xsd:float .
+
+asmo:hasReference a owl:DatatypeProperty ;
+    rdfs:label "has reference" ;
+    ns1:IAO_0000115 "A data property linking an entity with a reference (e.g. bibliographic) to another resource." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:anyURI .
+
+asmo:hasRelaxationDOF a owl:ObjectProperty ;
+    rdfs:label "has relaxation DOF" ;
+    ns1:IAO_0000115 "The relation between an Energy Calculation activity and the relaxation degrees of freedom set as constraints in the calculation." ;
+    rdfs:domain asmo:EnergyCalculation ;
+    rdfs:range asmo:RelaxationDOF .
+
+asmo:hasShearPlane a owl:ObjectProperty ;
+    rdfs:label "has shear plane" ;
+    ns1:IAO_0000115 "The relation between a Shear spatial transformation and a specific plane within a material where shear deformation is applied." ;
+    rdfs:domain asmo:Shear ;
+    rdfs:range cmso:Plane ;
+    rdfs:subPropertyOf asmo:hasPlane .
+
+asmo:hasStatisticalEnsemble a owl:ObjectProperty ;
+    rdfs:label "has statistical ensemble" ;
+    ns1:IAO_0000115 "The relation between an activity and the statistical ensemble set in the simulation." ;
+    rdfs:domain prov:Activity ;
+    rdfs:range asmo:StatisticalEnsemble .
+
+asmo:hasSubtrahend a owl:DatatypeProperty ;
+    rdfs:label "has subtrahend" ;
+    ns1:IAO_0000115 "A data property linking a subtraction with the subtrahend value." ;
+    rdfs:domain asmo:Subtraction ;
+    rdfs:range xsd:float .
+
+asmo:hasSum a owl:DatatypeProperty ;
+    rdfs:label "has sum" ;
+    ns1:IAO_0000115 "A data property linking an addition with the sum value." ;
+    rdfs:domain asmo:Addition ;
+    rdfs:range xsd:float .
+
+asmo:hasUnit a owl:ObjectProperty ;
+    rdfs:label "has unit" ;
+    ns1:IAO_0000115 "The relation between an entity and the unit of the quantity. (e.g. eV for energy cutoff)" ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( asmo:CalculatedProperty asmo:PhysicalQuantity asmo:SimulationParameter ) ] ;
+    rdfs:range <http://qudt.org/schema/qudt/Unit> .
+
+asmo:hasValue a owl:DatatypeProperty ;
+    rdfs:label "has value" ;
+    ns1:IAO_0000115 "A data property linking an entity to its value." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:float .
+
+asmo:usesSimulationAlgorithm a owl:ObjectProperty ;
+    rdfs:label "uses simulation algorithm" ;
+    ns1:IAO_0000115 "The relation between a Simulation activity and a simulation algorithm used or implemented as part of the simulation or calculation." ;
+    rdfs:domain asmo:Simulation ;
+    rdfs:range asmo:SimulationAlgorithm .
+
+asmo:wasCalculatedBy a owl:ObjectProperty ;
+    rdfs:label "was calculated by" ;
+    ns1:IAO_0000115 "The relation between a calculated property and the activity through which it was obtained." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( asmo:CalculatedProperty asmo:PhysicalQuantity ) ] ;
+    rdfs:range prov:Activity .
+
+schema:affiliation a owl:AnnotationProperty .
+
+schema:citation a owl:AnnotationProperty .
+
+schema:codeRepository a owl:AnnotationProperty .
+
+schema:creativeWorkStatus a owl:AnnotationProperty .
+
+schema:email a owl:AnnotationProperty .
+
+schema:familyName a owl:AnnotationProperty .
+
+schema:funder a owl:AnnotationProperty .
+
+schema:givenName a owl:AnnotationProperty .
+
+schema:logo a owl:AnnotationProperty .
+
+schema:name a owl:AnnotationProperty .
+
+schema:url a owl:AnnotationProperty .
 
 <https://w3id.org/evoknowledge/c/molecular-simulation> a owl:Ontology ;
     rdfs:label "Molecular simulation domain ontology"@en ;
-    owl:versionInfo "0.1.0" .
+    dcterms:source <https://github.com/OCDO/asmo/tree/33e1a529d90eea83952bd0d6d2c2ff141ebfcce3> ;
+    owl:versionInfo "0.3.0" .
+
+ext:ActiveLearning a owl:Class ;
+    rdfs:label "active learning"@en ;
+    rdfs:subClassOf evo:Method ;
+    skos:definition "A way of building training data in which the current model selects the next configurations to compute, usually those for which its prediction is most uncertain."@en ;
+    evo:proposalId "onto-proposal:04fa0ac68a11dfc7"^^xsd:string .
+
+ext:AllAtomModel a owl:Class ;
+    rdfs:label "all-atom model"@en ;
+    rdfs:subClassOf evo:Method ;
+    skos:altLabel "AA model"@en,
+        "all-atom"@en,
+        "atomistic molecular dynamics"@en ;
+    skos:definition "A molecular model representing every atom explicitly, used as a fine-grained reference for coarse-graining."@en ;
+    evo:proposalId "onto-proposal:fdf2c78f03595ec4"^^xsd:string .
+
+ext:AutocorrelationFunction a owl:Class ;
+    rdfs:label "autocorrelation function"@en ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "ACF"@en ;
+    skos:definition "A time-correlation function of a dynamic variable whose decay quantifies relaxation processes."@en ;
+    evo:proposalId "onto-proposal:03e8eb6c7407292e"^^xsd:string .
+
+ext:CoarseGrainedMapping a owl:Class ;
+    rdfs:label "coarse-grained mapping"@en ;
+    rdfs:subClassOf evo:Concept ;
+    skos:altLabel "coarse-graining mapping"@en,
+        "mapping scheme"@en ;
+    skos:definition "The rule that assigns the atoms of a detailed model to the beads of a coarse-grained model."@en ;
+    evo:proposalId "onto-proposal:7c15c67c1a6ff6b6"^^xsd:string .
+
+ext:CoarseGrainedMolecularDynamics a owl:Class ;
+    rdfs:label "coarse-grained molecular dynamics"@en ;
+    rdfs:subClassOf asmo:MolecularDynamics ;
+    skos:altLabel "CG-MD"@en,
+        "CG-MD model"@en ;
+    skos:definition "A molecular dynamics simulation performed with a coarse-grained force field."@en ;
+    evo:proposalId "onto-proposal:ca311497653db407"^^xsd:string .
+
+ext:CompressibilityFactor a owl:Class ;
+    rdfs:label "compressibility factor"@en ;
+    rdfs:subClassOf asmo:InputParameter ;
+    skos:definition "The parameter controlling the penalty for local density deviation from the mean density in the field potential."@en ;
+    evo:proposalId "onto-proposal:25c24ef19aef86d4"^^xsd:string .
+
+ext:CoordinationNumber a owl:Class ;
+    rdfs:label "coordination number"@en ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "cAB"@en,
+        "number of unlike neighbors"@en ;
+    skos:definition "The integral of the radial distribution function up to its first peak, characterizing intermolecular contacts."@en ;
+    evo:proposalId "onto-proposal:cf08b622c02741b4"^^xsd:string .
+
+ext:DifferentiableSimulation a owl:Class ;
+    rdfs:label "differentiable simulation"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:definition "A simulation whose results can be differentiated with respect to the parameters of its model, so that these can be fitted to target observables by gradient descent."@en ;
+    evo:proposalId "onto-proposal:bcc5bcebac8c8fdf"^^xsd:string .
+
+ext:DissipativeParticleDynamics a owl:Class ;
+    rdfs:label "dissipative particle dynamics"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "DPD"@en,
+        "DPD model"@en,
+        "DPD simulation"@en ;
+    skos:definition "A mesoscopic simulation method with soft conservative, dissipative, and random forces between coarse beads."@en ;
+    evo:proposalId "onto-proposal:8c66df95cf26c636"^^xsd:string .
+
+ext:EquivariantPotential a owl:Class ;
+    rdfs:label "equivariant potential"@en ;
+    rdfs:subClassOf asmo:MachineLearningPotential ;
+    skos:altLabel "equivariant neural network potential"@en ;
+    skos:definition "A machine learning potential whose internal vectors and tensors rotate together with the atomic structure, so that the symmetries of space are kept exactly."@en ;
+    evo:proposalId "onto-proposal:7e9792c7dca1f775"^^xsd:string .
+
+ext:FENEPotential a owl:Class ;
+    rdfs:label "FENE potential"@en ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:altLabel "FENE"@en,
+        "finitely extensible nonlinear elastic potential"@en ;
+    skos:definition "A bond potential that rises without limit as the bond approaches its largest possible length, used between the beads of coarse-grained polymer chains."@en ;
+    evo:proposalId "onto-proposal:4660a274cd796438"^^xsd:string .
+
+ext:ForceMatching a owl:Class ;
+    rdfs:label "force matching"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:definition "A method that fits a potential so that it reproduces the forces found in a more detailed reference calculation."@en ;
+    evo:proposalId "onto-proposal:ff5609188e737aed"^^xsd:string .
+
+ext:GeneticAlgorithm a owl:Class ;
+    rdfs:label "genetic algorithm"@en ;
+    rdfs:subClassOf evo:Method ;
+    skos:altLabel "GA"@en ;
+    skos:definition "An evolutionary optimization method that iteratively selects, crosses over, and mutates candidate solutions to improve a fitness function."@en ;
+    evo:proposalId "onto-proposal:6d0796bfc2118bb6"^^xsd:string .
+
+ext:GraphNeuralNetworkPotential a owl:Class ;
+    rdfs:label "graph neural network potential"@en ;
+    rdfs:subClassOf asmo:MachineLearningPotential ;
+    skos:altLabel "GNN potential"@en ;
+    skos:definition "A machine learning potential that treats atoms as the nodes and their neighbour relations as the edges of a graph, and learns the energy by passing information along the edges."@en ;
+    evo:proposalId "onto-proposal:426034893b9f8309"^^xsd:string .
+
+ext:HoppingFrequency a owl:Class ;
+    rdfs:label "hopping frequency"@en ;
+    rdfs:subClassOf asmo:InputParameter ;
+    skos:definition "The rate at which a slip-spring hops between adjacent beads along polymer chains, controlling slip-spring mobility."@en ;
+    evo:proposalId "onto-proposal:2195763a25beb1d9"^^xsd:string .
+
+ext:HybridParticleFieldMolecularDynamics a owl:Class ;
+    rdfs:label "hybrid particle-field molecular dynamics"@en ;
+    rdfs:subClassOf asmo:MolecularDynamics ;
+    skos:altLabel "hPF"@en,
+        "hPF simulation"@en,
+        "hPF-MD"@en,
+        "hybrid particle-field model"@en,
+        "hybrid particle-field simulation"@en ;
+    skos:definition "A molecular dynamics scheme in which nonbonded interactions are replaced by density-field potentials while bonded interactions are kept explicit."@en ;
+    evo:proposalId "onto-proposal:12d07c68ac665b98"^^xsd:string .
+
+ext:IterativeBoltzmannInversion a owl:Class ;
+    rdfs:label "iterative Boltzmann inversion"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "IBI"@en ;
+    skos:definition "A coarse-graining method that adjusts the interactions of a coarse-grained model step by step until it reproduces the structural distributions of a more detailed reference model."@en ;
+    evo:proposalId "onto-proposal:2c472af1ab16f97a"^^xsd:string .
+
+ext:KremerGrestModel a owl:Class ;
+    rdfs:label "Kremer-Grest model"@en ;
+    rdfs:subClassOf ext:CoarseGrainedModel ;
+    skos:altLabel "KG model"@en,
+        "KG polymer model"@en,
+        "Kremer-Grest"@en ;
+    skos:definition "A bead-spring coarse-grained polymer model with excluded volume and bond interactions commonly used in molecular dynamics simulations."@en ;
+    evo:proposalId "onto-proposal:c0f54af66941107a"^^xsd:string .
+
+ext:MeanSquareDisplacement a owl:Class ;
+    rdfs:label "mean-square displacement"@en ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "MSD"@en ;
+    skos:definition "The average squared displacement of particles as a function of time, used to characterise translational dynamics."@en ;
+    evo:proposalId "onto-proposal:2bb70d0f324aac98"^^xsd:string .
+
+ext:Metadynamics a owl:Class ;
+    rdfs:label "metadynamics"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:definition "An enhanced sampling method that adds a growing bias potential along chosen collective variables, which drives the system out of the free-energy minima it has already visited."@en ;
+    evo:proposalId "onto-proposal:84236f584c83f493"^^xsd:string .
+
+ext:MorsePotential a owl:Class ;
+    rdfs:label "Morse potential"@en ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:definition "A pair potential built from two exponential terms, one repulsive and one attractive, so that a pair separates at a finite energy."@en ;
+    evo:proposalId "onto-proposal:a75329515ad70d07"^^xsd:string .
+
+ext:NonequilibriumMolecularDynamics a owl:Class ;
+    rdfs:label "nonequilibrium molecular dynamics"@en ;
+    rdfs:subClassOf asmo:MolecularDynamics ;
+    skos:altLabel "NEMD"@en,
+        "non-equilibrium molecular dynamics"@en ;
+    skos:definition "Molecular dynamics of a system that a field, a gradient or a deformation keeps away from equilibrium, used to obtain transport coefficients and mechanical response."@en ;
+    evo:proposalId "onto-proposal:c0ec056beab88c05"^^xsd:string .
+
+ext:PairDistributionFunction a owl:Class ;
+    rdfs:label "pair distribution function"@en ;
+    rdfs:subClassOf asmo:CalculatedProperty ;
+    skos:altLabel "PDF"@en,
+        "RDF"@en,
+        "g(r)"@en,
+        "radial distribution function"@en ;
+    skos:definition "The probability of finding a bead of one type at a given distance from a bead of another type, normalized to the bulk density."@en ;
+    evo:proposalId "onto-proposal:f60d13c43989ae30"^^xsd:string .
+
+ext:ParticleMeshEwald a owl:Class ;
+    rdfs:label "particle mesh Ewald"@en ;
+    rdfs:subClassOf asmo:SimulationAlgorithm ;
+    skos:altLabel "PME"@en ;
+    skos:definition "An algorithm for electrostatic interactions in periodic systems that computes their long-range part on a grid with fast Fourier transforms."@en ;
+    evo:proposalId "onto-proposal:17b382c2d4100570"^^xsd:string .
+
+ext:PotentialOfMeanForce a owl:Class ;
+    rdfs:label "potential of mean force"@en ;
+    rdfs:subClassOf asmo:FreeEnergy ;
+    skos:altLabel "PMF"@en ;
+    skos:definition "The effective free-energy landscape between molecules, commonly obtained by Boltzmann inversion of the radial distribution function."@en ;
+    evo:proposalId "onto-proposal:245c4689730528ee"^^xsd:string .
+
+ext:PrimitivePathAnalysis a owl:Class ;
+    rdfs:label "primitive path analysis"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:definition "An analysis of entangled chains that fixes their ends and shortens their contours without letting them cross, which leaves the shortest paths between entanglements."@en ;
+    evo:proposalId "onto-proposal:5e875a6197866f95"^^xsd:string .
+
+ext:ReactiveForceField a owl:Class ;
+    rdfs:label "reactive force field"@en ;
+    rdfs:subClassOf asmo:MolecularForceField ;
+    skos:definition "A force field that lets bonds form and break during a simulation. ReaxFF is a well-known example."@en ;
+    evo:proposalId "onto-proposal:4cb109875d5c8ab7"^^xsd:string .
+
+ext:RelativeEntropyMethod a owl:Class ;
+    rdfs:label "relative entropy method"@en ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "relative entropy minimization"@en ;
+    skos:definition "A coarse-graining method that fits a model by minimizing its relative entropy to a more detailed reference model, a measure of the information lost in coarse-graining."@en ;
+    evo:proposalId "onto-proposal:87b5e876ae282655"^^xsd:string .
+
+ext:RepulsionParameter a owl:Class ;
+    rdfs:label "repulsion parameter"@en ;
+    rdfs:subClassOf asmo:InputParameter ;
+    skos:altLabel "α" ;
+    skos:definition "A DPD interaction parameter controlling the magnitude of the nonbonded repulsive force between two bead types."@en ;
+    evo:proposalId "onto-proposal:c96d198accd5cf89"^^xsd:string .
+
+ext:SlipSpring a owl:Class ;
+    rdfs:label "slip-spring"@en ;
+    rdfs:subClassOf evo:Entity ;
+    skos:altLabel "slip-link"@en,
+        "slip-spring bond"@en,
+        "slipspring"@en ;
+    skos:definition "A virtual harmonic bond between monomers of two chains that moves stochastically along the backbones to represent an entanglement."@en ;
+    evo:proposalId "onto-proposal:1222573d6eb69831"^^xsd:string .
+
+ext:SlipSpringModel a owl:Class ;
+    rdfs:label "slip-spring model"@en ;
+    rdfs:subClassOf evo:Method ;
+    skos:definition "A multi-chain simulation model that replaces chain noncrossability by mobile spring-like topological constraints between chains."@en ;
+    evo:proposalId "onto-proposal:7ed3ab451d137a9a"^^xsd:string .
+
+ext:TersoffPotential a owl:Class ;
+    rdfs:label "Tersoff potential"@en ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:definition "A many-body potential for covalent solids in which the strength of each bond depends on the atoms around it."@en ;
+    evo:proposalId "onto-proposal:80551a266ad418d0"^^xsd:string .
+
+ext:Transferability a owl:Class ;
+    rdfs:label "transferability"@en ;
+    rdfs:subClassOf evo:Concept ;
+    skos:definition "The ability of a model to describe states, compositions or systems other than those it was fitted to."@en ;
+    evo:proposalId "onto-proposal:57d4129c33c3998e"^^xsd:string .
+
+ext:UnitedAtomModel a owl:Class ;
+    rdfs:label "united-atom model"@en ;
+    rdfs:subClassOf ext:CoarseGrainedModel ;
+    skos:altLabel "UA"@en,
+        "UA model"@en,
+        "united-atom"@en ;
+    skos:definition "A coarse-grained molecular model in which groups of atoms, such as CH2 units, are represented by single interaction sites."@en ;
+    evo:proposalId "onto-proposal:7fcdc9d0e9c04231"^^xsd:string .
+
+ext:isDerivedFrom a owl:ObjectProperty ;
+    rdfs:label "is derived from"@en ;
+    rdfs:domain ext:CoarseGrainedModel ;
+    rdfs:range evo:Method ;
+    skos:altLabel "is coarse-grained from"@en ;
+    skos:definition "Links a coarse-grained model to the more detailed model from which its interactions were obtained."@en ;
+    evo:proposalId "onto-proposal:60abd7435f2ebf0e"^^xsd:string .
+
+ext:isSimulatedWith a owl:ObjectProperty ;
+    rdfs:label "is simulated with"@en ;
+    rdfs:domain evo:Entity ;
+    rdfs:range evo:Method ;
+    skos:altLabel "is modelled with"@en ;
+    skos:definition "Links a material or system to the model or simulation method used to study it."@en ;
+    evo:proposalId "onto-proposal:c4d0fa14613c4786"^^xsd:string .
+
+mdo:GeneralizedGradientApproximation a owl:Class ;
+    rdfs:label "Generalized Gradient Approximation"@en ;
+    rdfs:comment "A GeneralizedGradientApproximation is a classification of exchange correlation energy functionals that only use the local value of the electronic density and its gradient."@en ;
+    rdfs:subClassOf mdo:ExchangeCorrelationEnergyFunctional .
+
+mdo:HybridGeneralizedGradientApproximation a owl:Class ;
+    rdfs:label "Hybrid Generalized Gradient Approximation"@en ;
+    rdfs:comment "A hybrid generalized gradient approximation is a classification of exchange correlation energy functionals that combine exact exchange from Hartree–Fock theory with generalized gradient approximation."@en ;
+    rdfs:subClassOf mdo:HybridFunctional .
+
+mdo:HybridMetaGeneralizedGradientApproximation a owl:Class ;
+    rdfs:label "Hybrid Meta Generalized Gradient Approximation"@en ;
+    rdfs:comment "A hybrid meta generalized gradient approximation is a classification of exchange correlation energy functionals that combine exact exchange from Hartree–Fock theory with meta generalized gradient approximation."@en ;
+    rdfs:subClassOf mdo:HybridFunctional .
+
+mdo:LocalDensityApproximation a owl:Class ;
+    rdfs:label "Local Density Approximation"@en ;
+    rdfs:comment "A LDA is a classification of exchange correlation energy functionals that only use the local value of the electronic density."@en ;
+    rdfs:subClassOf mdo:ExchangeCorrelationEnergyFunctional .
+
+mdo:MetaGeneralizedGradientApproximation a owl:Class ;
+    rdfs:label "Meta Generalized Gradient Approximation"@en ;
+    rdfs:comment "A MetaGeneralizedGradientApproximation is a classification of exchange correlation energy functionals that only use the local value of the electronic density and its gradient and the Kohn–Sham orbital kinetic energy density."@en ;
+    rdfs:subClassOf mdo:ExchangeCorrelationEnergyFunctional .
+
+mdo:hasXCFunctional a owl:ObjectProperty ;
+    rdfs:label "has XC functional"@en ;
+    rdfs:comment "hasXCFunctional represents the relationship between a density functional theory method and the exchange-correlation energy functionals it takes."@en ;
+    rdfs:domain asmo:DensityFunctionalTheory ;
+    rdfs:range mdo:ExchangeCorrelationEnergyFunctional .
+
+dc:contributor a owl:AnnotationProperty .
+
+dc:creator a owl:AnnotationProperty .
+
+dc:description a owl:AnnotationProperty .
+
+dc:title a owl:AnnotationProperty .
+
+dcterms:Agent a owl:Class .
+
+dcterms:LicenseDocument a owl:Class .
+
+dcterms:contributor a owl:AnnotationProperty ;
+    rdfs:label "Contributor"@en-us ;
+    rdfs:comment "Examples of a Contributor include a person, an organization, or a service. Typically, the name of a Contributor should be used to indicate the entity."@en-us ;
+    rdfs:subPropertyOf dc:contributor ;
+    skos:definition "An entity responsible for making contributions to the resource."@en-us .
+
+cmso:ComputationalSample a owl:Class ;
+    rdfs:label "Computational Sample" ;
+    ns1:IAO_0000115 "A computational sample is a representative system of a material for analysis through computational methods in the context of materials science." ;
+    rdfs:subClassOf evo:Entity ;
+    evo:proposalId "onto-proposal:482210fc4e724cee"^^xsd:string .
+
+cmso:SimulationCell a owl:Class ;
+    rdfs:label "Simulation Cell" ;
+    ns1:IAO_0000115 "A simulation cell is a representation of the structure or system to be simulated. It is often a three-dimensional box (although not necessarily), where information about the crystal structure and material is contained." ;
+    skos:altLabel "Box",
+        "Supercell" .
+
+cmso:Vector a owl:Class ;
+    rdfs:label "Vector" ;
+    ns1:IAO_0000115 "Vector is a quantity that has a magnitude and direction." .
+
+<http://qudt.org/schema/qudt/Unit> a owl:Class ;
+    rdfs:label "Unit" ;
+    dcterms:description "A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities the same kind (more generally of equivalent dimension). For example, the meter is a quantity of length that has been rigorously defined and standardized by the BIPM (International Board of Weights and Measures). Any measurement of the length can be expressed as a number multiplied by the unit meter. More formally, the value of a physical quantity Q with respect to a unit (U) is expressed as the scalar multiple of a real number (n) and U, as  \\(Q = nU\\)."^^<http://qudt.org/schema/qudt/LatexString> ;
+    rdfs:isDefinedBy <http://qudt.org/2.1/schema/qudt> .
+
+prov:influenced a owl:ObjectProperty ;
+    rdfs:label "influenced" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    owl:inverseOf prov:wasInfluencedBy ;
+    prov:category "expanded" ;
+    prov:component "agents-responsibility" ;
+    prov:inverse "wasInfluencedBy" ;
+    prov:sharesDefinitionWith prov:Influence .
+
+prov:wasAttributedTo a owl:ObjectProperty ;
+    rdfs:label "wasAttributedTo" ;
+    rdfs:comment "Attribution is the ascribing of an entity to an agent."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "agents-responsibility" ;
+    prov:definition "Attribution is the ascribing of an entity to an agent."@en ;
+    prov:inverse "contributed" ;
+    prov:qualifiedForm prov:Attribution,
+        prov:qualifiedAttribution .
+
+prov:wasDerivedFrom a owl:ObjectProperty ;
+    rdfs:label "wasDerivedFrom" ;
+    rdfs:comment "The more specific subproperties of prov:wasDerivedFrom (i.e., prov:wasQuotedFrom, prov:wasRevisionOf, prov:hadPrimarySource) should be used when applicable."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "derivations" ;
+    prov:definition "A derivation is a transformation of an entity into another, an update of an entity resulting in a new one, or the construction of a new entity based on a pre-existing entity."@en ;
+    prov:inverse "hadDerivation" ;
+    prov:qualifiedForm prov:Derivation,
+        prov:qualifiedDerivation .
+
+prov:wasGeneratedBy a owl:ObjectProperty ;
+    rdfs:label "wasGeneratedBy" ;
+    rdfs:domain prov:Entity ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range prov:Activity ;
+    rdfs:subPropertyOf prov:wasInfluencedBy ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:inverse "generated" ;
+    prov:qualifiedForm prov:Generation,
+        prov:qualifiedGeneration .
+
+asmo:DensityFunctionalTheory a owl:Class ;
+    rdfs:label "Density Functional Theory" ;
+    ns1:IAO_0000115 "Density functional theory is a computational method used to study the electronic structure and ground state of atoms, molecules, and, solids. This technique determines the properties of a many-electron system through functionals of the spatially dependent electron density." ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "DFT" .
+
+asmo:EnergyCalculation a owl:Class ;
+    rdfs:label "Energy Calculation" ;
+    ns1:IAO_0000115 "Energy calculation is an activity where the energy of the system is computed within the given optimization constraints." ;
+    rdfs:comment "This activity does not specify the way the energy is calculated, it can be used to refer to a rigid calculation or also to energy minimization or optimization. See RelaxationDOF class for specifics about the constraints." ;
+    rdfs:subClassOf asmo:Simulation .
+
+asmo:FreeEnergy a owl:Class ;
+    rdfs:label "Free Energy" ;
+    rdfs:subClassOf asmo:Energy .
+
+asmo:Length a owl:Class ;
+    rdfs:label "Length" ;
+    ns1:IAO_0000115 "Length is a physical quantity that measures the distance between two points." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.L03498"^^xsd:anyURI ;
+    rdfs:comment "Length is can also be understood to mean the longest dimension of an object." ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Length"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/LENG"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "l" .
+
+asmo:MolecularForceField a owl:Class ;
+    rdfs:label "Force Field",
+        "Molecular Force Field" ;
+    ns1:IAO_0000115 "Molecular force field is a type of interatomic potential that contains the functional forms used to describe the intra- and inter-molecular potential energy of a collection of atoms, and the corresponding parameters that will determine the energy of a given configuration." ;
+    ns1:IAO_0000119 "ISBN-13: 9780192524706" ;
+    rdfs:subClassOf asmo:InteratomicPotential .
+
+asmo:MonteCarloMethod a owl:Class ;
+    rdfs:label "Monte Carlo Method" ;
+    ns1:IAO_0000115 "Monte Carlo Method is a computational method that models the probability of different outcomes. The system is evolved to a new state which is chosen from a randomly generated ensemble of possible future states. Then, using some criteria, this new state is accepted or rejected with a certain probability." ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "MC",
+        "Monte Carlo Simulation" .
+
+asmo:Pressure a owl:Class ;
+    rdfs:label "Pressure" ;
+    ns1:IAO_0000115 "Pressure is a physical quantity that expresses the normal force acting on a surface divided by the area of that surface." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.P04819"^^xsd:anyURI ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Pressure"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/PRES"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "P" ;
+    skos:closeMatch emmo:EMMO_50a44256_9dc5_434b_bad4_74a4d9a29989 ;
+    evo:proposalId "onto-proposal:4616259b41e487e6"^^xsd:string .
+
+asmo:Shear a owl:Class ;
+    rdfs:label "Shear" ;
+    ns1:IAO_0000115 "Shear is a type of spatial transformation in which an object is distorted such that its shape changes while parallel lines remain parallel, but angles between them may change. This transformation shifts parts of the object in a specific direction, typically along one axis, while keeping the opposite axis fixed." ;
+    rdfs:subClassOf asmo:SpatialTransformation .
+
+asmo:Volume a owl:Class ;
+    rdfs:label "Volume" ;
+    ns1:IAO_0000115 "Volume is a physical quantity that measures the three-dimensional space contained within an object or shape." ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Volume"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/VOLU"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "V" .
+
+asmo:hasPlane a owl:ObjectProperty ;
+    rdfs:label "has plane" ;
+    rdfs:domain asmo:SpatialTransformation ;
+    rdfs:range cmso:Plane .
+
+cmso:Plane a owl:Class ;
+    rdfs:label "Plane" ;
+    ns1:IAO_0000115 "In mathematics, a plane is a two-dimensional space or flat surface that extends indefinitely." ;
+    ns1:OBCS_0000221 "𝑎 𝑥 + 𝑏 𝑦 + 𝑐 𝑧 + 𝑑 = 0" ;
+    rdfs:comment "The equation of a plane is 𝑎 𝑥 + 𝑏 𝑦 + 𝑐 𝑧 + 𝑑 = 0 , where 𝑎 , 𝑏 , and 𝑐 are the components of the normal vector ⃑ 𝑛 = ( 𝑎 , 𝑏 , 𝑐 ) , which is perpendicular to the plane or any vector parallel to the plane." .
+
+skos:note a owl:AnnotationProperty ;
+    skos:definition "A general note, for any purpose."@en .
+
+asmo:Addition a owl:Class ;
+    rdfs:label "Addition" ;
+    ns1:IAO_0000115 "An arithmetic operation by which the total or sum of two or more numbers is computed, symbolized by the plus symbol +." ;
+    rdfs:subClassOf asmo:MathematicalOperation .
+
+asmo:Exponentiation a owl:Class ;
+    rdfs:label "Exponentiation" ;
+    ns1:IAO_0000115 "An arithmetic operation by which a number (the base) is raised to the power of another number (the exponent), symbolized by ** or ^. It represents repeated multiplication of the base by itself." ;
+    rdfs:subClassOf asmo:MathematicalOperation .
+
+asmo:MachineLearningPotential a owl:Class ;
+    rdfs:label "Machine Learning Potential" ;
+    ns1:IAO_0000115 "Machine Learning Potential is an interatomic potential which maps the 3N-dimensional configurational space of the system onto its potential energy surface, represented by a discrete set of DFT energies included in the training dataset." ;
+    ns1:IAO_0000119 "https://doi.org/10.1016/j.actamat.2021.116980"^^xsd:anyURI ;
+    rdfs:comment "Some of the most commonly used MLIP are: Atomic Cluster Expansion (ACE), Moment Tensor Potential (MTP) and Neural Network Potential (NNP)" ;
+    rdfs:subClassOf asmo:InteratomicPotential ;
+    skos:altLabel "MLIP",
+        "MLP",
+        "MLFF"@en,
+        "machine learning force field"@en ;
+    evo:proposalId "onto-proposal:5aca4e1b83e603b7"^^xsd:string,
+        "onto-proposal:ae40f9164ca2c2b6"^^xsd:string .
+
+asmo:Multiplication a owl:Class ;
+    rdfs:label "Multiplication" ;
+    ns1:IAO_0000115 "An arithmetic operation by which the product of two numbers is computed, symbolized by x or *." ;
+    ns1:IAO_0000119 "http://purl.obolibrary.org/obo/NCIT_C90596"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:MathematicalOperation .
+
+asmo:OutputParameter a owl:Class ;
+    rdfs:label "Output Parameter" ;
+    ns1:IAO_0000115 "Output Parameter is a parameter resulting from a software tool performing the numerical calculations." ;
+    rdfs:subClassOf asmo:SimulationParameter .
+
+asmo:Stress a owl:Class ;
+    rdfs:label "Stress" ;
+    rdfs:subClassOf asmo:PhysicalQuantity .
+
+asmo:StructureManipulation a owl:Class ;
+    rdfs:label "Structure Manipulation" ;
+    ns1:IAO_0000115 "Structure manipulation is an activity where methods are applied to a structure (e.g. atomic structure) to modify it." ;
+    rdfs:subClassOf prov:Activity .
+
+asmo:ThermodynamicFreeEnergy a owl:Class ;
+    rdfs:label "Thermodynamic Free Energy" ;
+    ns1:IAO_0000115 "Thermodynamic free energy is the energy in a physical system that can be converted to do work." ;
+    rdfs:subClassOf asmo:CalculatedProperty,
+        asmo:Energy .
+
+asmo:Time a owl:Class ;
+    rdfs:label "Time" ;
+    ns1:IAO_0000115 "Time is a base quantity in the measuring system upon which SI is based used to sequence and measure duration of events." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.T06375"^^xsd:anyURI ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Time"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/TIME"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "t" .
+
+asmo:hasSimulationParameter a owl:ObjectProperty ;
+    rdfs:label "has simulation parameter" ;
+    ns1:IAO_0000115 "The relation between a Simulation activity and the simulation parameters used (or physical quantities used as simulation parameters)." ;
+    rdfs:domain asmo:Simulation ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( asmo:PhysicalQuantity asmo:SimulationParameter ) ] .
+
+mdo:HybridFunctional a owl:Class ;
+    rdfs:label "Hybrid Functional"@en ;
+    rdfs:comment "A hybrid functional is a classification of exchange correlation energy functionals that combine exact exchange from HartreeFock theory with another exchange correlation energy approximation."@en ;
+    rdfs:subClassOf mdo:ExchangeCorrelationEnergyFunctional .
+
+asmo:Barostat a owl:Class ;
+    rdfs:label "Barostat" ;
+    ns1:IAO_0000115 "Barostat is an algorithm used in molecular dynamics simulations to control system pressure." ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+asmo:Division a owl:Class ;
+    rdfs:label "Division" ;
+    ns1:IAO_0000115 "An arithmetic operation by which the quotient of two numbers (dividend and divisor) is computed, symbolized by / or ÷." ;
+    rdfs:subClassOf asmo:MathematicalOperation .
+
+asmo:KPointMesh a owl:Class ;
+    rdfs:label "KPoint Mesh" ;
+    ns1:IAO_0000115 "K-Point mesh type is an input parameter that indicates how the Bloch vectors (k points) used to sample the Brillouin zone are provided." ;
+    rdfs:subClassOf asmo:InputParameter .
+
+asmo:PeriodicBoundaryCondition a owl:Class ;
+    rdfs:label "Periodic Boundary Condition" ;
+    ns1:IAO_0000115 "Periodic boundary conditions (PBCs) are input parameters that define the directions in which the simulation cell is replicated to approximate an infinite system." ;
+    rdfs:subClassOf asmo:InputParameter ;
+    skos:altLabel "PBC" .
+
+asmo:PointDefectCreation a owl:Class ;
+    rdfs:label "Point Defect Creation" ;
+    ns1:IAO_0000115 "Point defect creation is a type of structure manipulation to introduce a point defect, i.e. add, delete or substitute atoms." ;
+    rdfs:subClassOf asmo:StructureManipulation .
+
+asmo:Subtraction a owl:Class ;
+    rdfs:label "Subtraction" ;
+    ns1:IAO_0000115 "An arithmetic operation by which the removal of a number from another number or amount is computed, symbolized by the minus symbol -." ;
+    rdfs:subClassOf asmo:MathematicalOperation .
+
+ext:CoarseGrainedModel a owl:Class ;
+    rdfs:label "coarse-grained model"@en ;
+    rdfs:subClassOf evo:Method ;
+    skos:altLabel "CG"@en,
+        "CG model"@en,
+        "coarse-grained"@en,
+        "coarse-graining"@en,
+        "coarse-graining method"@en ;
+    skos:definition "A simplified polymer representation in which groups of atoms are merged into effective beads to access longer length and time scales."@en ;
+    evo:proposalId "onto-proposal:e19b3539be9380ee"^^xsd:string .
+
+asmo:EquationOfStateFit a owl:Class ;
+    rdfs:label "Equation of State Fit" ;
+    ns1:IAO_0000115 "Equation of state is a relationship between the volume of a body and the pressure to which it is subjected. There are multiple proposed equations for fitting the values of the energy as a function of the volume obtained from ab-initio and molecular dynamics calculations." ;
+    rdfs:subClassOf asmo:SimulationAlgorithm ;
+    skos:altLabel "EOS",
+        "Equation of State" .
+
+asmo:MolecularDynamics a owl:Class ;
+    rdfs:label "Molecular Dynamics" ;
+    ns1:IAO_0000115 "Molecular dynamics is a computational method for simulation of complex systems, modelled at the atomic level. The equations of motion are solved numerically to follow the time evolution of the system, allowing the derivation of kinetic and thermodynamic properties of interest by means of ‘computer experiments’." ;
+    ns1:IAO_0000119 "https://doi.org/10.1038/npg.els.0003048"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    skos:altLabel "MD",
+        "molecular dynamics simulation"@en ;
+    evo:proposalId "onto-proposal:da75b78593f29d26"^^xsd:string .
+
+asmo:RelaxationDOF a owl:Class ;
+    rdfs:label "Relaxation Degrees of Freedom" ;
+    ns1:IAO_0000115 "Relaxation Degrees of Freedom are the degrees of freedom allowed for the relaxation of the simulation cell in an atomistic simulation." ;
+    rdfs:comment "The instances of this class indicate the type of relaxation allowed, i.e. relaxation of the atomic positions, cell volume and cell shape." ;
+    skos:altLabel "RelaxationDOF" .
+
+asmo:SimulationParameter a owl:Class ;
+    rdfs:label "Simulation Parameter" ;
+    ns1:IAO_0000115 "Simulation parameter is a parameter for a software tool to perform numerical calculations." ;
+    rdfs:subClassOf evo:Property ;
+    evo:proposalId "onto-proposal:08e5f73c2fbd8b23"^^xsd:string .
+
+asmo:MathematicalOperation a owl:Class ;
+    rdfs:label "Mathematical Operation" ;
+    ns1:IAO_0000115 "In mathematics, an operation is a function which takes zero or more input values (also called \"operands\" or \"arguments\") to a well-defined output value." ;
+    ns1:IAO_0000119 "https://en.wikipedia.org/wiki/Operation_(mathematics)"^^xsd:anyURI ;
+    rdfs:seeAlso "http://purl.obolibrary.org/obo/NCIT_C54025"^^xsd:anyURI ;
+    rdfs:subClassOf prov:Activity .
+
+asmo:SpatialTransformation a owl:Class ;
+    rdfs:label "Spatial Transformation" ;
+    ns1:IAO_0000115 "Spatial transformation is a type of structure manipulation to convert the coordinates of an image to the coordinates of a reference image." ;
+    ns1:IAO_0000119 "https://doi.org/10.1561/0600000009"^^xsd:anyURI ;
+    rdfs:comment "The spatial transformations that involve translation or rotation are generally considered rigid body or Euclidean transformations, since the Euclidean distances within images are preserved. In contrast, the other ones are classified as non-rigid or elastic." ;
+    rdfs:subClassOf asmo:StructureManipulation .
+
+mdo:ExchangeCorrelationEnergyFunctional a owl:Class ;
+    rdfs:label "Exchange Correlation Energy Functional"@en ;
+    rdfs:comment "An ExchangeCorrelationEnergyFunctional is a functional to compute the exchange correlation energy."@en ;
+    rdfs:subClassOf evo:Method ;
+    evo:proposalId "onto-proposal:14be4bdeccc3eb40"^^xsd:string .
+
+asmo:Energy a owl:Class ;
+    rdfs:label "Energy" ;
+    ns1:IAO_0000115 "Energy is a physical quantity characterizing the ability of a system to do work." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.E02101"^^xsd:anyURI ;
+    rdfs:seeAlso "https://qudt.org/vocab/quantitykind/Energy"^^xsd:anyURI,
+        "https://si-digital-framework.org/quantities/ENGY"^^xsd:anyURI ;
+    rdfs:subClassOf asmo:PhysicalQuantity ;
+    skos:altLabel "E" .
+
+asmo:Simulation a owl:Class ;
+    rdfs:label "Simulation" ;
+    ns1:IAO_0000115 "In computational materials science, a simulation refers to the production of a computer model of a material system, for the purpose of imitating a process over time." ;
+    rdfs:subClassOf prov:Activity .
+
+asmo:StatisticalEnsemble a owl:Class ;
+    rdfs:label "Statistical Ensemble" ;
+    ns1:IAO_0000115 "Statistical Ensemble is a collection of points in phase space. The points are distributed according to a probability density, which is determined by the chosen fixed macroscopic parameters (NPT, NVT, etc.). Each point represents a typical system at any particular instant of time." ;
+    ns1:IAO_0000119 "ISBN-13: 9780192524706" ;
+    rdfs:subClassOf evo:Concept ;
+    evo:proposalId "onto-proposal:98336f07b3e4216b"^^xsd:string .
+
+asmo:Thermostat a owl:Class ;
+    rdfs:label "Thermostat" ;
+    ns1:IAO_0000115 "Thermostat is an algorithm used in molecular dynamics simulations to control the system's temperature." ;
+    rdfs:subClassOf asmo:SimulationAlgorithm .
+
+prov:Agent a owl:Class ;
+    rdfs:label "Agent" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    prov:category "starting-point" ;
+    prov:component "agents-responsibility" ;
+    prov:definition "An agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity. "@en ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-agent"^^xsd:anyURI ;
+    prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Agent"^^xsd:anyURI .
+
+prov:Entity a owl:Class ;
+    rdfs:label "Entity" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:constraints "http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig"^^xsd:anyURI ;
+    prov:definition "An entity is a physical, digital, conceptual, or other kind of thing with some fixed aspects; entities may be real or imaginary. "@en ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-entity"^^xsd:anyURI ;
+    prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Entity"^^xsd:anyURI .
+
+asmo:InteratomicPotential a owl:Class ;
+    rdfs:label "Interatomic Potential" ;
+    ns1:IAO_0000115 "Interatomic potentials, in the context of computer simulations, are mathematical functions to calculate the potential energy of a system of atoms with given positions in space." ;
+    ns1:IAO_0000119 "https://en.wikipedia.org/wiki/Interatomic_potential"^^xsd:anyURI ;
+    rdfs:subClassOf evo:Method ;
+    evo:proposalId "onto-proposal:564e8d2d947cd608"^^xsd:string .
+
+asmo:InputParameter a owl:Class ;
+    rdfs:label "Input Parameter" ;
+    ns1:IAO_0000115 "Input Parameter is a parameter provided as input to the software tool performing the numerical calculations." ;
+    rdfs:subClassOf asmo:SimulationParameter .
+
+asmo:SimulationAlgorithm a owl:Class ;
+    rdfs:label "Simulation Algorithm" ;
+    ns1:IAO_0000115 "A simulation algorithm is a computational method used to represent and approximate a system's behavior based on mathematical models and input parameters." ;
+    rdfs:subClassOf asmo:ComputationalMethod ;
+    evo:proposalId "onto-proposal:e953bfd301d5e41a"^^xsd:string .
+
+prov:wasInfluencedBy a owl:ObjectProperty ;
+    rdfs:label "wasInfluencedBy" ;
+    rdfs:comment "This property has multiple RDFS domains to suit multiple OWL Profiles. See <a href=\"#owl-profile\">PROV-O OWL Profile</a>.",
+        "Because prov:wasInfluencedBy is a broad relation, its more specific subproperties (e.g. prov:wasInformedBy, prov:actedOnBehalfOf, prov:wasEndedBy, etc.) should be used when applicable."@en ;
+    rdfs:domain _:n8b67057411fe47f49e864871bf165ed6b14 ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    rdfs:range _:n8b67057411fe47f49e864871bf165ed6b15 ;
+    prov:category "qualified" ;
+    prov:component "agents-responsibility" ;
+    prov:editorialNote """The sub-properties of prov:wasInfluencedBy can be elaborated in more detail using the Qualification Pattern. For example, the binary relation :baking prov:used :spoon can be qualified by asserting :baking prov:qualifiedUsage [ a prov:Usage; prov:entity :spoon; prov:atLocation :kitchen ] .
+
+Subproperties of prov:wasInfluencedBy may also be asserted directly without being qualified.
+
+prov:wasInfluencedBy should not be used without also using one of its subproperties. 
+"""@en ;
+    prov:inverse "influenced" ;
+    prov:qualifiedForm prov:Influence,
+        prov:qualifiedInfluence ;
+    prov:sharesDefinitionWith prov:Influence .
+
+asmo:PhysicalQuantity a owl:Class ;
+    rdfs:label "Physical Quantity" ;
+    ns1:IAO_0000115 "Attribute of a phenomenon, body or substance that may be distinguished qualitatively and determined quantitatively." ;
+    ns1:IAO_0000119 "https://doi.org/10.1351/goldbook.Q04982"^^xsd:anyURI ;
+    rdfs:subClassOf evo:Property ;
+    evo:proposalId "onto-proposal:6824ea4135b52103"^^xsd:string .
+
+asmo:ComputationalMethod a owl:Class ;
+    rdfs:label "Computational Method" ;
+    ns1:IAO_0000115 "Computational method is a method used to numerically solve mathematical models and study the behaviour of physical systems." ;
+    rdfs:subClassOf evo:Method ;
+    evo:proposalId "onto-proposal:5e84468f9e213060"^^xsd:string .
+
+prov:Activity a owl:Class ;
+    rdfs:label "Activity" ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> ;
+    owl:disjointWith prov:Entity ;
+    prov:category "starting-point" ;
+    prov:component "entities-activities" ;
+    prov:constraints "http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig"^^xsd:anyURI ;
+    prov:definition "An activity is something that occurs over a period of time and acts upon or with entities; it may include consuming, processing, transforming, modifying, relocating, using, or generating entities." ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-Activity"^^xsd:anyURI ;
+    prov:n "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Activity"^^xsd:anyURI .
+
+asmo:CalculatedProperty a owl:Class ;
+    rdfs:label "Calculated Property" ;
+    rdfs:subClassOf evo:Property ;
+    skos:definition "A calculated property is a property of a material resulting from a calculation or simulation." ;
+    evo:proposalId "onto-proposal:21b51eea499a0890"^^xsd:string .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty rdfs:range ;
+    owl:annotatedSource prov:wasInfluencedBy ;
+    owl:annotatedTarget _:n8b67057411fe47f49e864871bf165ed6b15 ;
+    prov:definition "influencer: an identifier (o1) for an ancestor entity, activity, or agent that the former depends on;" ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-influence" .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty rdfs:domain ;
+    owl:annotatedSource prov:wasInfluencedBy ;
+    owl:annotatedTarget _:n8b67057411fe47f49e864871bf165ed6b14 ;
+    prov:definition "influencee: an identifier (o2) for an entity, activity, or agent; " ;
+    prov:dm "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-influence" .
+
+[] a owl:Axiom ;
+    rdfs:comment "Derivation is a particular case of trace (see http://www.w3.org/TR/prov-dm/#term-trace), since it links an entity to another entity that contributed to its existence." ;
+    owl:annotatedProperty rdfs:subPropertyOf ;
+    owl:annotatedSource prov:wasDerivedFrom ;
+    owl:annotatedTarget prov:wasInfluencedBy .
+
+[] a owl:Axiom ;
+    rdfs:comment "Attribution is a particular case of trace (see http://www.w3.org/TR/prov-dm/#concept-trace), in the sense that it links an entity to the agent that ascribed it." ;
+    owl:annotatedProperty rdfs:subPropertyOf ;
+    owl:annotatedSource prov:wasAttributedTo ;
+    owl:annotatedTarget prov:wasInfluencedBy ;
+    prov:definition "IF wasAttributedTo(e2,ag1,aAttr) holds, THEN wasInfluencedBy(e2,ag1) also holds. " .
+
+_:n8b67057411fe47f49e864871bf165ed6b20 rdf:first prov:Agent ;
+    rdf:rest ( prov:Entity ) .
+
+_:n8b67057411fe47f49e864871bf165ed6b22 rdf:first prov:Activity ;
+    rdf:rest ( prov:Agent prov:Entity ) .
+
+_:n8b67057411fe47f49e864871bf165ed6b25 rdf:first prov:Activity ;
+    rdf:rest _:n8b67057411fe47f49e864871bf165ed6b20 .
+
+_:n8b67057411fe47f49e864871bf165ed6b14 a owl:Class ;
+    owl:unionOf _:n8b67057411fe47f49e864871bf165ed6b22 .
+
+_:n8b67057411fe47f49e864871bf165ed6b15 a owl:Class ;
+    owl:unionOf _:n8b67057411fe47f49e864871bf165ed6b25 .
 

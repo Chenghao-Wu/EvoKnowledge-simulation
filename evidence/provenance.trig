@@ -1,0 +1,1464 @@
+@prefix evo: <https://w3id.org/evoknowledge/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/evoknowledge/graph/evidence> {
+    <https://w3id.org/evoknowledge/activity/00c2972167edb711> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/05594fc79765d168> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/08678c8295cf55a4> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/0c9ffc702291ac92> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/145386ed7a2176fa> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/14c5a7eabf9a7f42> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/15eb63f9dab5a86f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/160f42e6e5aed12c> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/20debaa106b73c7b> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/26bdf028eda13a32> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/2d88824d1692394f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/33dee6991c5ff603> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/3645e2348acb4fea> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/3798cfd51fe4fa05> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/3e0e8cb3e18afebe> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/46b9272428c261b9> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/5641a5306a9a39a8> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/5ed962ab41d885fe> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/5fbcafb4ed9a6a3d> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/61e4dcd375c67049> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/69f99688a728745c> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/6b2637cac680370b> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/6e999f346c149b62> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/6fa463fdebb73f9f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/7566ab60b1cec76e> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/788df08f5455f1c1> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/7e75d106c25a095f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/82ed1e45f852f986> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/85d118832bf6f484> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/89cc046e26f531a6> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/8acfa5fd05a612a3> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/8f2e2419e6080b3f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/951e519bc070e3cf> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/9783701364e46f91> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/9bd1180abe788014> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/9d43470dfd516386> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/9f8ddf303bdb62db> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/a25f23a7caaacada> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/a3310cd43e46bddf> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/af6754776e14261b> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/b5b29019decc4a48> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/b80ee954cf289b64> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/bb47283bc093886f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/bf83721380833780> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/c444c3e8b84d2f60> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/c8680de9190ec810> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/c8ef49d89bab10e0> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/ca88149abe7f8b61> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/d23e47cd879df9c6> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/d838fb605ad8b4db> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/d8478187b3f8b839> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/d9c0d783f51a0b3f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/e3b0dbed619c6dac> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/eb862c8c6c93a78f> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/eca7ccff0dc57d53> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/eeb826a8ff2a68d0> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/f15a6e030cca7808> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/f2c662be4a6be956> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/f66ba04554a80785> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/fe29b99e38cc5c4e> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/activity/fe4ebabb4fbc0915> a prov:Activity ;
+        prov:wasAssociatedWith "agent" ;
+        evo:extractionMethod "agent" .
+
+    <https://w3id.org/evoknowledge/evidence/001d6c7761ac48e2> a evo:Evidence ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:identifier "evidence:001d6c7761ac48e2" ;
+        evo:pageNumber 6 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/93618a91711846ab> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"The stress\\u2212strain curves from dilation and compression deformations of the ICPM and CG-MD model of matrix-free PGNs in the FCC structure\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:treeNode "0005" .
+
+    <https://w3id.org/evoknowledge/evidence/0713794d3875b4a9> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:0713794d3875b4a9" ;
+        evo:pageNumber 5 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/78b223db845b438e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"Simulation box of a polymer melt confined by an array of nanotubes.\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/1774631d6fd7676c> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:1774631d6fd7676c" ;
+        evo:pageNumber 10 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/362e5f0b7ce846a8> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"there is also a reference model from which they were derived. This is a veteran hard-core coarse-grained MD model of polystyrene\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0016" .
+
+    <https://w3id.org/evoknowledge/evidence/19d606d34ccd2800> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:19d606d34ccd2800" ;
+        evo:pageNumber 5 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/78b223db845b438e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"slip-springs have been employed in DPD simulations of polymer melts\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/227246003c89feae> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:227246003c89feae" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"four-arm symmetric star PS melts with arm length\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/23cb35fed8d10103> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:23cb35fed8d10103" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"three-arm asymmetric star PS melts with long arm\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/24b4f8872a2de0ad> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:24b4f8872a2de0ad" ;
+        evo:pageNumber 5 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/78b223db845b438e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"Simulations are performed with and without slip-springs for every setup\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/350afed3d2336fe5> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:350afed3d2336fe5" ;
+        evo:pageNumber 10 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/362e5f0b7ce846a8> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"there are two DPD models, one without, the other with slip-springs\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0016" .
+
+    <https://w3id.org/evoknowledge/evidence/407073432d66bb2c> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:407073432d66bb2c" ;
+        evo:pageNumber 11 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/b053b46d64644625> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"Self-diffusion coefficients of SS-hPF models with (blue) and without (red) slip-spring moving over branch point and reference CG-MD models (green) for three-arm asymmetric star PS melts\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0006" .
+
+    <https://w3id.org/evoknowledge/evidence/42d1afb02ccb7f42> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:42d1afb02ccb7f42" ;
+        evo:pageNumber 4 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/419b9ed3be8446e4> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"The coarse-grained force field of polystyrene melts was originally developed by Qian and co-workers\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0009" .
+
+    <https://w3id.org/evoknowledge/evidence/4723717404d7afb6> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:4723717404d7afb6" ;
+        evo:pageNumber 5 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/78b223db845b438e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"Polymer chains are modelled using a standard bead-spring model, where DPD beads are connected by a weak Hookean spring\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/522b0ca12d9fc572> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:522b0ca12d9fc572" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"The CG model of star-shaped polystyrene melts employed in the present study\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/534ac35261169c68> a evo:Evidence ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:identifier "evidence:534ac35261169c68" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/bfdc37bc5e6f4272> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"This CG model of polymers retains the thermodynamic, dynamics, and mechanical properties of the underlying AA-MD model\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:treeNode "0005" .
+
+    <https://w3id.org/evoknowledge/evidence/58c0b285dbd8f35a> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:58c0b285dbd8f35a" ;
+        evo:pageNumber 6 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/4efaa881fff340d5> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"polystyrene melts derived from MD and hPF simulations employing different compressibility parameters\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/5e6a5009d29394aa> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:5e6a5009d29394aa" ;
+        evo:pageNumber 6 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/5e1090c590ae447c> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"the SS-hPF model of star PS melts by comparing it with corresponding hPF and CG-MD simulations\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0004" .
+
+    <https://w3id.org/evoknowledge/evidence/6a5b3f23c37fe643> a evo:Evidence ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:identifier "evidence:6a5b3f23c37fe643" ;
+        evo:pageNumber 2 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/d38542a089964e3c> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"to simulate a complete matrix-free PGN system at the micrometer scale\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:treeNode "0004" .
+
+    <https://w3id.org/evoknowledge/evidence/779d3c3cfe316db2> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:779d3c3cfe316db2" ;
+        evo:pageNumber 10 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/362e5f0b7ce846a8> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"Relaxation times of knot formation of hPF simulations $(\\\\kappa = 0.1)$ with and without slip-springs of polystyrene melts\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0016" .
+
+    <https://w3id.org/evoknowledge/evidence/8718f2cc20fa2902> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:8718f2cc20fa2902" ;
+        evo:pageNumber 1 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/ea0ae5faef404ae2> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"namely the slip-spring hybrid particle-field (SS-hPF) model\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0002" .
+
+    <https://w3id.org/evoknowledge/evidence/8c2a09e6df6ecf67> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:8c2a09e6df6ecf67" ;
+        evo:pageNumber 4 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/419b9ed3be8446e4> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"to retain probability distribution functions of their all-atom counterparts\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0009" .
+
+    <https://w3id.org/evoknowledge/evidence/9629cb5b6997859b> a evo:Evidence ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:identifier "evidence:9629cb5b6997859b" ;
+        evo:pageNumber 4 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/7a34ac7af9a24e5e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"The implicit chain particle model (ICPM) is a coarse-grained particle-based model\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:treeNode "0005" .
+
+    <https://w3id.org/evoknowledge/evidence/a319d23b004200b6> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:a319d23b004200b6" ;
+        evo:pageNumber 6 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/5e1090c590ae447c> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"from SS-hPF (solid lines), hPF (dotted\\u2212 dashed lines), and CG-MD (symbols) simulations of four-arm symmetric star PS melts\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0004" .
+
+    <https://w3id.org/evoknowledge/evidence/a79a8ab4e7158f69> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:a79a8ab4e7158f69" ;
+        evo:pageNumber 5 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/78b223db845b438e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"the coarse-grained polystyrene (CG-PS) model\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/b484a8253c3bdcfa> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:b484a8253c3bdcfa" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"are derived by retaining their respective probability distribution functions of all-atom references using the iterative Boltzmann inversion method\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/cb5ec0013400ad56> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:cb5ec0013400ad56" ;
+        evo:pageNumber 10 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/362e5f0b7ce846a8> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"This is a veteran hard-core coarse-grained MD model of polystyrene\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0016" .
+
+    <https://w3id.org/evoknowledge/evidence/d0c37975ccb605a4> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:d0c37975ccb605a4" ;
+        evo:pageNumber 5 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/78b223db845b438e> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"For the unconfined melts, 1668, 834, 556, 417, and 278 of these chains are simulated in a cubic\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0010" .
+
+    <https://w3id.org/evoknowledge/evidence/d81cb3daf7a5516d> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:d81cb3daf7a5516d" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"a one-bead-permonomer scheme is applied to map the fine-grained all-atom model\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/e5d210cdc97aebc2> a evo:Evidence ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:identifier "evidence:e5d210cdc97aebc2" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/bfdc37bc5e6f4272> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"demonstrate the protocol for deriving PMF between PGNs based on the CG-MD model and using these PMFs as effective interparticle interactions\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:treeNode "0005" .
+
+    <https://w3id.org/evoknowledge/evidence/e7362a08dfc55ab4> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:e7362a08dfc55ab4" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"in the hPF scheme the CG nonbonded interactions are computed through the density functional field\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/ef8c3e04d04cd390> a evo:Evidence ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:identifier "evidence:ef8c3e04d04cd390" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/a0d595cb6a244977> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"The CG model of star-shaped polystyrene melts employed in the present study is built upon a recently developed CG-hPF model of linear PS melts\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:treeNode "0003" .
+
+    <https://w3id.org/evoknowledge/evidence/f4ca7a8acd7e8709> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:f4ca7a8acd7e8709" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/c3b61b6266af46dd> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"(i) parent hard-core MD model, the (ii) soft-core hPF description derived from it, and the (iii) hPF description with slipsprings added\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0009" .
+
+    <https://w3id.org/evoknowledge/evidence/f82d648ddce53217> a evo:Evidence ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:identifier "evidence:f82d648ddce53217" ;
+        evo:pageNumber 3 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/bfdc37bc5e6f4272> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"a temperaturetransferable systematic CG-MD model of poly(methyl methacrylate) (PMMA)\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:treeNode "0005" .
+
+    <https://w3id.org/evoknowledge/evidence/ff312200d2d1dfa7> a evo:Evidence ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:identifier "evidence:ff312200d2d1dfa7" ;
+        evo:pageNumber 4 ;
+        evo:readReceipt <https://w3id.org/evoknowledge/read/419b9ed3be8446e4> ;
+        evo:relationToClaim "supports" ;
+        evo:selector "{\"exact\": \"hPF simulations without slip-springs and with slip-springs (SSPF)\", \"kind\": \"text\", \"prefix\": null, \"suffix\": null}" ;
+        evo:source <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:treeNode "0009" .
+
+    <https://w3id.org/evoknowledge/read/4efaa881fff340d5> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:pageNumber 6 .
+
+    <https://w3id.org/evoknowledge/read/7a34ac7af9a24e5e> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:pageNumber 4 .
+
+    <https://w3id.org/evoknowledge/read/93618a91711846ab> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:pageNumber 6 .
+
+    <https://w3id.org/evoknowledge/read/b053b46d64644625> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:pageNumber 11 .
+
+    <https://w3id.org/evoknowledge/read/c3b61b6266af46dd> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:pageNumber 3 .
+
+    <https://w3id.org/evoknowledge/read/d38542a089964e3c> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:pageNumber 2 .
+
+    <https://w3id.org/evoknowledge/read/ea0ae5faef404ae2> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:pageNumber 1 .
+
+    <https://w3id.org/evoknowledge/read/5e1090c590ae447c> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:pageNumber 6 .
+
+    <https://w3id.org/evoknowledge/read/419b9ed3be8446e4> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:pageNumber 4 .
+
+    <https://w3id.org/evoknowledge/read/bfdc37bc5e6f4272> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-15> ;
+        evo:documentSha256 "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:pageNumber 3 .
+
+    <https://w3id.org/evoknowledge/read/362e5f0b7ce846a8> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:pageNumber 10 .
+
+    <https://w3id.org/evoknowledge/read/78b223db845b438e> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-05> ;
+        evo:documentSha256 "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:pageNumber 5 .
+
+    <https://w3id.org/evoknowledge/read/a0d595cb6a244977> a evo:ReadReceipt ;
+        prov:endedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:used <https://w3id.org/evoknowledge/doc/pub-10> ;
+        evo:documentSha256 "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:pageNumber 3 .
+
+    <https://w3id.org/evoknowledge/doc/pub-15> a evo:Source ;
+        rdfs:label "Implicit Chain Particle Model for Polymer-Grafted Nanoparticles" ;
+        evo:checksum "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e" ;
+        evo:doi "10.1021/acs.macromol.2c02272" ;
+        evo:identifier "doc:pub-15" .
+
+    <https://w3id.org/evoknowledge/doc/pub-10> a evo:Source ;
+        rdfs:label "Slip-Spring Hybrid Particle-Field Molecular Dynamics for Coarse-Graining Branched Polymer Melts: Polystyrene Melts as an Example" ;
+        evo:checksum "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0" ;
+        evo:doi "10.1021/acs.jctc.2c00107" ;
+        evo:identifier "doc:pub-10" .
+
+    <https://w3id.org/evoknowledge/doc/pub-05> a evo:Source ;
+        rdfs:label "Knotting behaviour of polymer chains in the melt state for soft-core models with and without slipsprings" ;
+        evo:checksum "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206" ;
+        evo:doi "10.1088/1361-648X/abef25" ;
+        evo:identifier "doc:pub-05" .
+}
+
+<https://w3id.org/evoknowledge/graph/published> {
+    <https://w3id.org/evoknowledge/claim/01003d126de6d783> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/eca7ccff0dc57d53> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:01003d126de6d783" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#SlipSpringModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-linear-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/f4ca7a8acd7e8709> .
+
+    <https://w3id.org/evoknowledge/claim/125fc64786909b39> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/eeb826a8ff2a68d0> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:125fc64786909b39" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/a79a8ab4e7158f69> ;
+        evo:textValue "coarse-grained polystyrene model" .
+
+    <https://w3id.org/evoknowledge/claim/12990fe8184000d3> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/08678c8295cf55a4> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:12990fe8184000d3" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/dpd-polymer-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/4723717404d7afb6> ;
+        evo:textValue "bead-spring DPD model" .
+
+    <https://w3id.org/evoknowledge/claim/1acc5a4ebf5cb3cc> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/d838fb605ad8b4db> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:1acc5a4ebf5cb3cc" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/linear-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/ef8c3e04d04cd390> ;
+        evo:textValue "linear polystyrene melt" .
+
+    <https://w3id.org/evoknowledge/claim/201708739bf3bd0a> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/46b9272428c261b9> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:201708739bf3bd0a" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/5e6a5009d29394aa> ;
+        evo:textValue "hybrid particle-field model of star polystyrene" .
+
+    <https://w3id.org/evoknowledge/claim/22993be1f31f9c0d> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/2d88824d1692394f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:22993be1f31f9c0d" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/b484a8253c3bdcfa> .
+
+    <https://w3id.org/evoknowledge/claim/26196a5820c57e7a> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/9bd1180abe788014> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:26196a5820c57e7a" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-linear-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/779d3c3cfe316db2> ;
+        evo:textValue "hybrid particle-field model of linear polystyrene with slip-springs" .
+
+    <https://w3id.org/evoknowledge/claim/371d8532cea12d7b> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/b5b29019decc4a48> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:371d8532cea12d7b" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate skos:altLabel ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/8718f2cc20fa2902> ;
+        evo:textValue "SS-hPF" .
+
+    <https://w3id.org/evoknowledge/claim/3b7790e91325dc17> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/7566ab60b1cec76e> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:3b7790e91325dc17" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/b484a8253c3bdcfa> .
+
+    <https://w3id.org/evoknowledge/claim/3c72208358cfd06f> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/82ed1e45f852f986> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:3c72208358cfd06f" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#HybridParticleFieldMolecularDynamics> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/8718f2cc20fa2902> .
+
+    <https://w3id.org/evoknowledge/claim/47823a3a90579693> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/f66ba04554a80785> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:47823a3a90579693" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#DissipativeParticleDynamics> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/dpd-polymer-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/4723717404d7afb6> .
+
+    <https://w3id.org/evoknowledge/claim/4a64acdde687022c> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/9f8ddf303bdb62db> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:4a64acdde687022c" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/b484a8253c3bdcfa> .
+
+    <https://w3id.org/evoknowledge/claim/55c67fe01350752e> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/20debaa106b73c7b> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:55c67fe01350752e" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/three-arm-asymmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/407073432d66bb2c> .
+
+    <https://w3id.org/evoknowledge/claim/568650fd6d8dc7b8> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/f15a6e030cca7808> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:568650fd6d8dc7b8" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#HybridParticleFieldMolecularDynamics> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/f4ca7a8acd7e8709> .
+
+    <https://w3id.org/evoknowledge/claim/71816603ae6a08a2> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/26bdf028eda13a32> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:71816603ae6a08a2" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/implicit-chain-particle-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/matrix-free-pmma-pgn> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/001d6c7761ac48e2> .
+
+    <https://w3id.org/evoknowledge/claim/718a388c7701fd25> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/c444c3e8b84d2f60> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:718a388c7701fd25" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/58c0b285dbd8f35a> ;
+        evo:textValue "hybrid particle-field model of linear polystyrene" .
+
+    <https://w3id.org/evoknowledge/claim/740047048d40545f> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/a25f23a7caaacada> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:740047048d40545f" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/dpd-polymer-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/nanotube-confined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/24b4f8872a2de0ad> .
+
+    <https://w3id.org/evoknowledge/claim/74028f1cf4e1056d> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/c8ef49d89bab10e0> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:74028f1cf4e1056d" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate skos:altLabel ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-linear-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/ff312200d2d1dfa7> ;
+        evo:textValue "SSPF" .
+
+    <https://w3id.org/evoknowledge/claim/772a8090a797e744> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/15eb63f9dab5a86f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:772a8090a797e744" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#SlipSpringModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-dpd-polymer-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/19d606d34ccd2800> .
+
+    <https://w3id.org/evoknowledge/claim/79f70c8bbc45c8d5> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/145386ed7a2176fa> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:79f70c8bbc45c8d5" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-pmma-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/implicit-chain-particle-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/e5d210cdc97aebc2> .
+
+    <https://w3id.org/evoknowledge/claim/7a26e53df4ad6256> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/af6754776e14261b> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:7a26e53df4ad6256" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/four-arm-symmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/a319d23b004200b6> .
+
+    <https://w3id.org/evoknowledge/claim/7aa90ef10f677513> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/0c9ffc702291ac92> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:7aa90ef10f677513" ;
+        evo:object <http://purls.helmholtz-metadaten.de/cmso/ComputationalSample> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/nanotube-confined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/0713794d3875b4a9> .
+
+    <https://w3id.org/evoknowledge/claim/7b593c3f29a7b941> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/d9c0d783f51a0b3f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:7b593c3f29a7b941" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/unconfined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/d0c37975ccb605a4> ;
+        evo:textValue "unconfined generic polymer melt (DPD)" .
+
+    <https://w3id.org/evoknowledge/claim/8b6d75a4557bc9d6> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/160f42e6e5aed12c> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:8b6d75a4557bc9d6" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/linear-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/58c0b285dbd8f35a> .
+
+    <https://w3id.org/evoknowledge/claim/906eb972ee757169> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/00c2972167edb711> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:906eb972ee757169" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-linear-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/1774631d6fd7676c> .
+
+    <https://w3id.org/evoknowledge/claim/936cdf96009dd6b1> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/7e75d106c25a095f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:936cdf96009dd6b1" ;
+        evo:object <http://purls.helmholtz-metadaten.de/cmso/ComputationalSample> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/unconfined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/d0c37975ccb605a4> .
+
+    <https://w3id.org/evoknowledge/claim/937fa3a26759739a> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/33dee6991c5ff603> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:937fa3a26759739a" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-star-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/four-arm-symmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/a319d23b004200b6> .
+
+    <https://w3id.org/evoknowledge/claim/958c3c330022f982> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/9783701364e46f91> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:958c3c330022f982" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/1774631d6fd7676c> .
+
+    <https://w3id.org/evoknowledge/claim/95fba744edaae924> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/8acfa5fd05a612a3> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:95fba744edaae924" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-pmma-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/f82d648ddce53217> ;
+        evo:textValue "coarse-grained PMMA model" .
+
+    <https://w3id.org/evoknowledge/claim/998060613e86b032> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/d23e47cd879df9c6> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:998060613e86b032" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-linear-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/linear-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/779d3c3cfe316db2> .
+
+    <https://w3id.org/evoknowledge/claim/9ffa4bd6fcc06a26> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/89cc046e26f531a6> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:9ffa4bd6fcc06a26" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/522b0ca12d9fc572> .
+
+    <https://w3id.org/evoknowledge/claim/a3614547417393d0> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/e3b0dbed619c6dac> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:a3614547417393d0" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#AllAtomModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/d81cb3daf7a5516d> .
+
+    <https://w3id.org/evoknowledge/claim/a6ee84ae2e7fff99> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/5ed962ab41d885fe> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:a6ee84ae2e7fff99" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/nanotube-confined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/0713794d3875b4a9> ;
+        evo:textValue "generic polymer melt confined by an array of nanotubes (DPD)" .
+
+    <https://w3id.org/evoknowledge/claim/a94ecfdb65a70df4> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/85d118832bf6f484> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:a94ecfdb65a70df4" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/implicit-chain-particle-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/9629cb5b6997859b> ;
+        evo:textValue "implicit chain particle model" .
+
+    <https://w3id.org/evoknowledge/claim/ac1b57ceff37d07f> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/6e999f346c149b62> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:ac1b57ceff37d07f" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/8c2a09e6df6ecf67> .
+
+    <https://w3id.org/evoknowledge/claim/b37d54e9c9520e9b> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/5641a5306a9a39a8> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:b37d54e9c9520e9b" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/matrix-free-pmma-pgn> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/6a5b3f23c37fe643> ;
+        evo:textValue "matrix-free PMMA-grafted nanoparticles" .
+
+    <https://w3id.org/evoknowledge/claim/b3ecc0fa87ae8bcd> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/ca88149abe7f8b61> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:b3ecc0fa87ae8bcd" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#SlipSpringModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/8718f2cc20fa2902> .
+
+    <https://w3id.org/evoknowledge/claim/b41f4a317a7e6890> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/9d43470dfd516386> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:b41f4a317a7e6890" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-pmma-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/f82d648ddce53217> .
+
+    <https://w3id.org/evoknowledge/claim/b831641f617f1d3e> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/788df08f5455f1c1> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:b831641f617f1d3e" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-pmma-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/534ac35261169c68> ;
+        evo:textValue "all-atom PMMA model" .
+
+    <https://w3id.org/evoknowledge/claim/bcad1e2b2d3370cc> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/f2c662be4a6be956> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:bcad1e2b2d3370cc" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#AllAtomModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-pmma-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/534ac35261169c68> .
+
+    <https://w3id.org/evoknowledge/claim/bfe94f607fc82a4e> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/8f2e2419e6080b3f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:bfe94f607fc82a4e" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/linear-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/42d1afb02ccb7f42> .
+
+    <https://w3id.org/evoknowledge/claim/c12890d4b122a122> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/fe4ebabb4fbc0915> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:c12890d4b122a122" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/dpd-polymer-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/unconfined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/24b4f8872a2de0ad> .
+
+    <https://w3id.org/evoknowledge/claim/c8065c77451f6f8f> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/d8478187b3f8b839> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:c8065c77451f6f8f" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate skos:altLabel ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/a79a8ab4e7158f69> ;
+        evo:textValue "CG-PS" .
+
+    <https://w3id.org/evoknowledge/claim/c841f25cea42bfca> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/bb47283bc093886f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:c841f25cea42bfca" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate skos:altLabel ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/implicit-chain-particle-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/9629cb5b6997859b> ;
+        evo:textValue "ICPM" .
+
+    <https://w3id.org/evoknowledge/claim/c9f756456515eb4e> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/3645e2348acb4fea> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:c9f756456515eb4e" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-pmma-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/matrix-free-pmma-pgn> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/001d6c7761ac48e2> .
+
+    <https://w3id.org/evoknowledge/claim/cd72d1fc393fc88d> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/05594fc79765d168> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:cd72d1fc393fc88d" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-star-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/three-arm-asymmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/407073432d66bb2c> .
+
+    <https://w3id.org/evoknowledge/claim/cf7720930b1f96cf> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/61e4dcd375c67049> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:cf7720930b1f96cf" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/four-arm-symmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/227246003c89feae> ;
+        evo:textValue "four-arm symmetric star polystyrene melt" .
+
+    <https://w3id.org/evoknowledge/claim/d11f4ea6d5f1a16a> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/3e0e8cb3e18afebe> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:d11f4ea6d5f1a16a" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-pmma-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-pmma-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/534ac35261169c68> .
+
+    <https://w3id.org/evoknowledge/claim/d12e5d3039b87fbb> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/bf83721380833780> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:d12e5d3039b87fbb" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/cb5ec0013400ad56> .
+
+    <https://w3id.org/evoknowledge/claim/dc77e04dc58cb2f5> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/951e519bc070e3cf> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:dc77e04dc58cb2f5" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/three-arm-asymmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/23cb35fed8d10103> ;
+        evo:textValue "three-arm asymmetric star polystyrene melt" .
+
+    <https://w3id.org/evoknowledge/claim/dd43b266c8f97735> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/69f99688a728745c> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:dd43b266c8f97735" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/5e6a5009d29394aa> ;
+        evo:textValue "slip-spring hybrid particle-field model of star polystyrene" .
+
+    <https://w3id.org/evoknowledge/claim/e63f423911a39a82> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/5fbcafb4ed9a6a3d> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:e63f423911a39a82" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-dpd-polymer-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/unconfined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/24b4f8872a2de0ad> .
+
+    <https://w3id.org/evoknowledge/claim/e779ab9982cc6021> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/c8680de9190ec810> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:e779ab9982cc6021" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-dpd-polymer-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/350afed3d2336fe5> ;
+        evo:textValue "bead-spring DPD model with slip-springs" .
+
+    <https://w3id.org/evoknowledge/claim/ef690b0e19417a9c> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/a3310cd43e46bddf> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:ef690b0e19417a9c" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#DissipativeParticleDynamics> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-dpd-polymer-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/19d606d34ccd2800> .
+
+    <https://w3id.org/evoknowledge/claim/f149bdecf24a8309> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/14c5a7eabf9a7f42> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:f149bdecf24a8309" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-star-polystyrene-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/polymers/entity/four-arm-symmetric-star-polystyrene-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/a319d23b004200b6> .
+
+    <https://w3id.org/evoknowledge/claim/f270b43b2e328d0d> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/6fa463fdebb73f9f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:f270b43b2e328d0d" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/implicit-chain-particle-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/9629cb5b6997859b> .
+
+    <https://w3id.org/evoknowledge/claim/f2a3aa2a9b0588d0> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/b80ee954cf289b64> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:f2a3aa2a9b0588d0" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/cg-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/522b0ca12d9fc572> ;
+        evo:textValue "coarse-grained model of star polystyrene" .
+
+    <https://w3id.org/evoknowledge/claim/f58b47a8ca7b5d5b> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/fe29b99e38cc5c4e> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:f58b47a8ca7b5d5b" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#HybridParticleFieldMolecularDynamics> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-hpf-linear-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/f4ca7a8acd7e8709> .
+
+    <https://w3id.org/evoknowledge/claim/f6d9317f8e77317d> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/eb862c8c6c93a78f> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:f6d9317f8e77317d" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/entity/ss-dpd-polymer-model> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate <https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith> ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/nanotube-confined-dpd-melt> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/24b4f8872a2de0ad> .
+
+    <https://w3id.org/evoknowledge/claim/fcbee685a522f88e> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/6b2637cac680370b> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:fcbee685a522f88e" ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdfs:label ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/all-atom-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/d81cb3daf7a5516d> ;
+        evo:textValue "all-atom polystyrene model" .
+
+    <https://w3id.org/evoknowledge/claim/ff5ff389827c060b> a evo:Claim ;
+        prov:generatedAtTime "2026-12-25T01:05:44+11:00"^^xsd:dateTime ;
+        prov:wasGeneratedBy <https://w3id.org/evoknowledge/activity/3798cfd51fe4fa05> ;
+        evo:claimStatus "published" ;
+        evo:identifier "claim:ff5ff389827c060b" ;
+        evo:object <https://w3id.org/evoknowledge/c/molecular-simulation/ext#HybridParticleFieldMolecularDynamics> ;
+        evo:ontologyVersion "0.2.0" ;
+        evo:predicate rdf:type ;
+        evo:revision 1 ;
+        evo:subject <https://w3id.org/evoknowledge/c/molecular-simulation/entity/hpf-star-polystyrene-model> ;
+        evo:supportStatus "supported" ;
+        evo:supportedBy <https://w3id.org/evoknowledge/evidence/e7362a08dfc55ab4> .
+}
+

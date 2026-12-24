@@ -1,0 +1,523 @@
+{
+  "base_version": "0.2.0",
+  "changes": [
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#AutocorrelationFunction",
+      "label": "autocorrelation function",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:03e8eb6c7407292e"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#ActiveLearning",
+      "label": "active learning",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:04fa0ac68a11dfc7"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/SimulationParameter",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:08e5f73c2fbd8b23"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#SlipSpring",
+      "label": "slip-spring",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:1222573d6eb69831"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#HybridParticleFieldMolecularDynamics",
+      "label": "hybrid particle-field molecular dynamics",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:12d07c68ac665b98"
+    },
+    {
+      "iri": "https://w3id.org/mdo/calculation/ExchangeCorrelationEnergyFunctional",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:14be4bdeccc3eb40"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#ParticleMeshEwald",
+      "label": "particle mesh Ewald",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:17b382c2d4100570"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#HoppingFrequency",
+      "label": "hopping frequency",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:2195763a25beb1d9"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:21b51eea499a0890"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PotentialOfMeanForce",
+      "label": "potential of mean force",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:245c4689730528ee"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CompressibilityFactor",
+      "label": "compressibility factor",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:25c24ef19aef86d4"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#MeanSquareDisplacement",
+      "label": "mean-square displacement",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:2bb70d0f324aac98"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#IterativeBoltzmannInversion",
+      "label": "iterative Boltzmann inversion",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:2c472af1ab16f97a"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#GraphNeuralNetworkPotential",
+      "label": "graph neural network potential",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:426034893b9f8309"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/Pressure",
+      "label": null,
+      "operation": "add_mapping",
+      "proposal_id": "onto-proposal:4616259b41e487e6"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#FENEPotential",
+      "label": "FENE potential",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:4660a274cd796438"
+    },
+    {
+      "iri": "http://purls.helmholtz-metadaten.de/cmso/ComputationalSample",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:482210fc4e724cee"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#ReactiveForceField",
+      "label": "reactive force field",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:4cb109875d5c8ab7"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/InteratomicPotential",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:564e8d2d947cd608"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#Transferability",
+      "label": "transferability",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:57d4129c33c3998e"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/MachineLearningPotential",
+      "label": "MLFF",
+      "operation": "add_label",
+      "proposal_id": "onto-proposal:5aca4e1b83e603b7"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/ComputationalMethod",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:5e84468f9e213060"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PrimitivePathAnalysis",
+      "label": "primitive path analysis",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:5e875a6197866f95"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom",
+      "label": "is derived from",
+      "operation": "add_object_property",
+      "proposal_id": "onto-proposal:60abd7435f2ebf0e"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/PhysicalQuantity",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:6824ea4135b52103"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#GeneticAlgorithm",
+      "label": "genetic algorithm",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:6d0796bfc2118bb6"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedMapping",
+      "label": "coarse-grained mapping",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:7c15c67c1a6ff6b6"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#EquivariantPotential",
+      "label": "equivariant potential",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:7e9792c7dca1f775"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#SlipSpringModel",
+      "label": "slip-spring model",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:7ed3ab451d137a9a"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#UnitedAtomModel",
+      "label": "united-atom model",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:7fcdc9d0e9c04231"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#TersoffPotential",
+      "label": "Tersoff potential",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:80551a266ad418d0"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#Metadynamics",
+      "label": "metadynamics",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:84236f584c83f493"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#RelativeEntropyMethod",
+      "label": "relative entropy method",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:87b5e876ae282655"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#DissipativeParticleDynamics",
+      "label": "dissipative particle dynamics",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:8c66df95cf26c636"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/StatisticalEnsemble",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:98336f07b3e4216b"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#MorsePotential",
+      "label": "Morse potential",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:a75329515ad70d07"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/MachineLearningPotential",
+      "label": "machine learning force field",
+      "operation": "add_label",
+      "proposal_id": "onto-proposal:ae40f9164ca2c2b6"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#DifferentiableSimulation",
+      "label": "differentiable simulation",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:bcc5bcebac8c8fdf"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/StrainRate",
+      "label": null,
+      "operation": "change_definition",
+      "proposal_id": "onto-proposal:bec39dbf9bb0edff"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#NonequilibriumMolecularDynamics",
+      "label": "nonequilibrium molecular dynamics",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:c0ec056beab88c05"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#KremerGrestModel",
+      "label": "Kremer-Grest model",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:c0f54af66941107a"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith",
+      "label": "is simulated with",
+      "operation": "add_object_property",
+      "proposal_id": "onto-proposal:c4d0fa14613c4786"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#RepulsionParameter",
+      "label": "repulsion parameter",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:c96d198accd5cf89"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedMolecularDynamics",
+      "label": "coarse-grained molecular dynamics",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:ca311497653db407"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoordinationNumber",
+      "label": "coordination number",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:cf08b622c02741b4"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/MolecularDynamics",
+      "label": "molecular dynamics simulation",
+      "operation": "add_label",
+      "proposal_id": "onto-proposal:da75b78593f29d26"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel",
+      "label": "coarse-grained model",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:e19b3539be9380ee"
+    },
+    {
+      "iri": "https://purls.helmholtz-metadaten.de/asmo/SimulationAlgorithm",
+      "label": null,
+      "operation": "add_subclass",
+      "proposal_id": "onto-proposal:e953bfd301d5e41a"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PairDistributionFunction",
+      "label": "pair distribution function",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:f60d13c43989ae30"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#AllAtomModel",
+      "label": "all-atom model",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:fdf2c78f03595ec4"
+    },
+    {
+      "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#ForceMatching",
+      "label": "force matching",
+      "operation": "add_class",
+      "proposal_id": "onto-proposal:ff5609188e737aed"
+    }
+  ],
+  "kind": "ontology",
+  "operator": "pull request",
+  "published_at": "2026-12-25T01:05:45+11:00",
+  "schema_digest": "4f141db95459eb22a3723af1cb2a502dfa986594e9e251ea12d055eef311d828",
+  "status": "published",
+  "validation": {
+    "onto-proposal:03e8eb6c7407292e": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:04fa0ac68a11dfc7": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:08e5f73c2fbd8b23": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:1222573d6eb69831": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:12d07c68ac665b98": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:14be4bdeccc3eb40": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:17b382c2d4100570": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:2195763a25beb1d9": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:21b51eea499a0890": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:245c4689730528ee": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:25c24ef19aef86d4": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:2bb70d0f324aac98": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:2c472af1ab16f97a": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:426034893b9f8309": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:4616259b41e487e6": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:4660a274cd796438": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:482210fc4e724cee": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:4cb109875d5c8ab7": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:564e8d2d947cd608": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:57d4129c33c3998e": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:5aca4e1b83e603b7": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:5e84468f9e213060": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:5e875a6197866f95": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:60abd7435f2ebf0e": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:6824ea4135b52103": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:6d0796bfc2118bb6": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:7c15c67c1a6ff6b6": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:7e9792c7dca1f775": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:7ed3ab451d137a9a": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:7fcdc9d0e9c04231": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:80551a266ad418d0": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:84236f584c83f493": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:87b5e876ae282655": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:8c66df95cf26c636": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:98336f07b3e4216b": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:a75329515ad70d07": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:ae40f9164ca2c2b6": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:bcc5bcebac8c8fdf": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:bec39dbf9bb0edff": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:c0ec056beab88c05": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:c0f54af66941107a": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:c4d0fa14613c4786": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:c96d198accd5cf89": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:ca311497653db407": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:cf08b622c02741b4": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:da75b78593f29d26": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:e19b3539be9380ee": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:e953bfd301d5e41a": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:f60d13c43989ae30": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:fdf2c78f03595ec4": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    },
+    "onto-proposal:ff5609188e737aed": {
+      "competency_questions": true,
+      "semantic": "consistent"
+    }
+  },
+  "version": "0.3.0"
+}
