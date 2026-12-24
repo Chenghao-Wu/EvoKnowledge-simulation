@@ -1,0 +1,21 @@
+name: Missing, wrong or disputed knowledge
+description: Report a gap, an error or a disagreement about a term or claim
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options: [Something is missing, Something is wrong, Sources disagree]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Term or claim, and what should change
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Paper (DOI), page and a short quote

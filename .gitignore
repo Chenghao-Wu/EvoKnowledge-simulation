@@ -1,0 +1,11 @@
+# Papers and everything made from their text stay on your machine.
+*.pdf
+documents/*
+!documents/catalog.jsonl
+vectree/
+
+# Local work. Released proposals are added by `evoknowledge repo propose`; open ones stay here.
+workspace/*
+!workspace/releases/
+!workspace/proposals/
+workspace/proposals/*

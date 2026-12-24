@@ -1,0 +1,116 @@
+{
+  "capabilities": {
+    "claim_proposal": true,
+    "document_search": true,
+    "evidence_trace": true,
+    "graph_query": true,
+    "ontology_proposal": true,
+    "ontology_query": true,
+    "tree_navigation": true
+  },
+  "claim_schema": {
+    "allowed_units": {},
+    "functional_predicates": [],
+    "required_conditions": {}
+  },
+  "description": "Molecular simulation: papers on methods, models and force fields (2021-2026), prepared for an ontology.",
+  "document_catalog": "documents/catalog.jsonl",
+  "domain": "molecular simulation methods and applications: molecular dynamics, dissipative particle dynamics, hybrid particle-field and slip-spring models, coarse-graining, force fields, machine-learning interatomic potentials, DFT",
+  "evidence_graph": "evidence/provenance.trig",
+  "governance": {
+    "branch": "main",
+    "provider": "github",
+    "repository": "Chenghao-Wu/EvoKnowledge-simulation"
+  },
+  "id": "molecular-simulation",
+  "kg_sources": [],
+  "knowledge_building_contract": {
+    "allowed_predicates": [],
+    "forbidden": [
+      "rdfs:subClassOf",
+      "owl:equivalentClass",
+      "owl:sameAs",
+      "rdfs:subPropertyOf"
+    ],
+    "min_confidence_to_query": 0.0,
+    "provenance_required": true,
+    "target_graph_pattern": "https://w3id.org/evoknowledge/graph/candidates/{session_id}",
+    "validation_pipeline": [
+      "structure",
+      "shacl",
+      "provenance",
+      "owl_consistency",
+      "review"
+    ],
+    "writable": true
+  },
+  "name": "Molecular simulation",
+  "namespaces": {
+    "ext": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#"
+  },
+  "ontology_profiles": {
+    "core": {
+      "id": "evoknowledge-core",
+      "version": "0.1.0"
+    },
+    "domain": {
+      "path": "ontology/tbox.owl"
+    },
+    "extensions": {
+      "namespace": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#",
+      "path": "ontology/tbox.owl",
+      "prefix": "ext",
+      "writable": false
+    },
+    "imports": []
+  },
+  "protocol_version": "0.1",
+  "provenance": {
+    "built_by": "evoknowledge",
+    "license": "UNSPECIFIED",
+    "source": "evoknowledge init"
+  },
+  "publication_policy": "review_required",
+  "query_limits": {
+    "result_cap": 100,
+    "timeout_s": 5.0
+  },
+  "read_limits": {
+    "max_chars_per_page": 20000,
+    "max_chars_per_read": 100000,
+    "max_images_per_read": 4,
+    "max_pages_per_read": 10,
+    "max_tree_chars": 60000
+  },
+  "reasoning_limits": {
+    "engine": "auto",
+    "max_classes": 4000,
+    "memory_mb": 2000,
+    "timeout_s": 60.0
+  },
+  "representations": [],
+  "routing": {
+    "dense_min": 0.35,
+    "dense_strong": 0.55,
+    "large_corpus": 50,
+    "large_corpus_relative_floor": 0.4,
+    "relevance_filters": true,
+    "rrf_k": 60,
+    "sparse_min": 1.0,
+    "sparse_strong": 4.0
+  },
+  "state": {
+    "index_revision": 3,
+    "knowledge_revision": 0,
+    "ontology_version": "0.1.0"
+  },
+  "summary_ref": "summary.md",
+  "vectree_index": "vectree/index_manifest.json",
+  "version": "0.1.0",
+  "vocabulary": {
+    "class_count": 0,
+    "data_properties": [],
+    "key_classes": [],
+    "object_properties": []
+  }
+}
