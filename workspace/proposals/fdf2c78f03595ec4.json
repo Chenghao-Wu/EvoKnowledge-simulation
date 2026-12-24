@@ -1,0 +1,114 @@
+{
+  "alt_labels": [
+    "AA model",
+    "all-atom",
+    "atomistic molecular dynamics"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A molecular model representing every atom explicitly, used as a fine-grained reference for coarse-graining.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-10",
+      "document_sha256": "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0",
+      "evidence_id": "evidence:1d15fde83477434f",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The all-atom (AA) model is an ideal choice to obtain (quasi) firstprinciple predictions from MD simulation",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:8eef031bff054c54",
+      "source_record": null,
+      "tree_node_id": "0003"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-17",
+      "document_sha256": "671c92a2ac0e8022f8be20ebaa488ae3067fa7d144c8490a6cda4c2bb59ded65",
+      "evidence_id": "evidence:750ecd1c74728ce9",
+      "page_number": 1,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "matching static correlation functions of the corresponding degrees of freedom in all-atom (AA) models",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:23f41757fdd14f01",
+      "source_record": null,
+      "tree_node_id": "0002"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-22",
+      "document_sha256": "f2b1c0a22227cc304b4f6581612fb11ec6add7949168f3b1558768c9d2ca4399",
+      "evidence_id": "evidence:6b3c89b95d5b2b7e",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we systematically examine five PDMS models at both all-atom (AA) and united-atom (UA) resolutions",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:3a448545845c449a",
+      "source_record": null,
+      "tree_node_id": "0003"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "all-atom model",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/core#Method",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:fdf2c78f03595ec4",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#AllAtomModel",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

@@ -1,0 +1,114 @@
+{
+  "alt_labels": [
+    "UA",
+    "UA model",
+    "united-atom"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A coarse-grained molecular model in which groups of atoms, such as CH2 units, are represented by single interaction sites.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:301f6a00e33d0427",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "We employ the same united-atom model of PE[40] for performing reference MD simulations",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:3771a359e28b4efb",
+      "source_record": null,
+      "tree_node_id": "0009"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-04",
+      "document_sha256": "05696ef7e348f302a8ee491d61106df81f8fe124f9ca6a180c728ef68d5efa3a",
+      "evidence_id": "evidence:34a23c801e47b181",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "a united-atom model of PE−PP copolymers",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:7171231236244aaa",
+      "source_record": null,
+      "tree_node_id": "0003"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-22",
+      "document_sha256": "f2b1c0a22227cc304b4f6581612fb11ec6add7949168f3b1558768c9d2ca4399",
+      "evidence_id": "evidence:d9073bc69c1f911e",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "** In this study, we systematically examine five PDMS models at both all-atom (AA) and united-atom (UA) resolutions, assessing their performance across a wide range of thermodynamic and transport properties",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:3a448545845c449a",
+      "source_record": null,
+      "tree_node_id": "0003"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "united-atom model",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:7fcdc9d0e9c04231",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#UnitedAtomModel",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

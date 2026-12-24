@@ -1,0 +1,74 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A pair potential built from two exponential terms, one repulsive and one attractive, so that a pair separates at a finite energy.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-14",
+      "document_sha256": "36f54db3ea77db819afeed2c484ec0eee3d5ce198ca3018701a391732786e2e6",
+      "evidence_id": "evidence:12fff85e96e15bc3",
+      "page_number": 7,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we tested our methods on the Modified Morse (MM) Potentials with different softness at different densities",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:20e0eb63bc084fa1",
+      "source_record": null,
+      "tree_node_id": "0013"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "Morse potential",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/InteratomicPotential",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:a75329515ad70d07",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#MorsePotential",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

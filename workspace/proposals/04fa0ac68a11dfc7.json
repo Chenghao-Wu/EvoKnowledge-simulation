@@ -1,0 +1,92 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A way of building training data in which the current model selects the next configurations to compute, usually those for which its prediction is most uncertain.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-13",
+      "document_sha256": "e9d87b24133b7d1087347d1463cc7226a2448071e7eee2b01c61355d1aa85d24",
+      "evidence_id": "evidence:74346642d592d203",
+      "page_number": 13,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "to acquire new data points based on model uncertainty",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:cf2bfbe0ad8147a2",
+      "source_record": null,
+      "tree_node_id": "0011"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-17",
+      "document_sha256": "671c92a2ac0e8022f8be20ebaa488ae3067fa7d144c8490a6cda4c2bb59ded65",
+      "evidence_id": "evidence:2acb997f62535c9b",
+      "page_number": 11,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "possibly through active learning schemes, as done in MLFFs of interatomic potential",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:fe582bfb241846b8",
+      "source_record": null,
+      "tree_node_id": "0007"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "active learning",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/core#Method",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:04fa0ac68a11dfc7",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#ActiveLearning",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

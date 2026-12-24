@@ -1,0 +1,94 @@
+{
+  "alt_labels": [
+    "PME"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "An algorithm for electrostatic interactions in periodic systems that computes their long-range part on a grid with fast Fourier transforms.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-07",
+      "document_sha256": "f5d4cda3d10ded1b293daf657a042fa183812215fa4ebeaa96fa6dd15edd8a86",
+      "evidence_id": "evidence:744621a7db28db8c",
+      "page_number": 5,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Long-range Coulomb interactions were calculated using the particle mesh Ewald",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:ade042cc93174a52",
+      "source_record": null,
+      "tree_node_id": "0007"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-13",
+      "document_sha256": "e9d87b24133b7d1087347d1463cc7226a2448071e7eee2b01c61355d1aa85d24",
+      "evidence_id": "evidence:f7451d24090b412c",
+      "page_number": 20,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The Particle Mesh Ewald approach is used to compute long-range",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:b8a896bf32134b33",
+      "source_record": null,
+      "tree_node_id": "0015"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "particle mesh Ewald",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/SimulationAlgorithm",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:17b382c2d4100570",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#ParticleMeshEwald",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

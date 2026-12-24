@@ -1,0 +1,95 @@
+{
+  "alt_labels": [
+    "coarse-graining mapping",
+    "mapping scheme"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "The rule that assigns the atoms of a detailed model to the beads of a coarse-grained model.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-09",
+      "document_sha256": "96fdd41e7d9a2ddc5db4d94644fa58adffd9584abb1276355392ddc73053d700",
+      "evidence_id": "evidence:e1024ce6d58ea91c",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "in which four heavy atoms and their attached hydrogen atoms were mapped to one DPD bead",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:517b481ba8c74066",
+      "source_record": null,
+      "tree_node_id": "0003"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-02",
+      "document_sha256": "989cafdf8cd71a381a5218155dd025aaf1d5447c9a2ef850aa2a4d04edd8a62d",
+      "evidence_id": "evidence:280bd8e0ffe70068",
+      "page_number": 5,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Coarse-graining mapping (a) from the atomistic model to the CG model from the mapping rule (b)",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:f346fb7006884c4b",
+      "source_record": null,
+      "tree_node_id": "0004"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "coarse-grained mapping",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/core#Concept",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:7c15c67c1a6ff6b6",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedMapping",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

@@ -1,0 +1,114 @@
+{
+  "alt_labels": [
+    "slip-link",
+    "slip-spring bond",
+    "slipspring"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A virtual harmonic bond between monomers of two chains that moves stochastically along the backbones to represent an entanglement.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:18568ae719fc6493",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Slip-springs are virtual harmonic bonds between monomers of two different polymer chains",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:78798e5919014ff8",
+      "source_record": null,
+      "tree_node_id": "0007"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-02",
+      "document_sha256": "989cafdf8cd71a381a5218155dd025aaf1d5447c9a2ef850aa2a4d04edd8a62d",
+      "evidence_id": "evidence:0885ccf1764a0ae7",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The slip-springs mimic the interchain confinement of the surrounding chains imposed on the probed chain",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:862fe4975fb14249",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-05",
+      "document_sha256": "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206",
+      "evidence_id": "evidence:fc5f99fb9919d9e8",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "At the same time, it has been shown that the introduction of slip-springs does not alter the polymer structure",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:c3b61b6266af46dd",
+      "source_record": null,
+      "tree_node_id": "0009"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "slip-spring",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/core#Entity",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:1222573d6eb69831",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#SlipSpring",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

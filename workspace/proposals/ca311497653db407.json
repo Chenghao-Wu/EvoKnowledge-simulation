@@ -1,0 +1,113 @@
+{
+  "alt_labels": [
+    "CG-MD",
+    "CG-MD model"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A molecular dynamics simulation performed with a coarse-grained force field.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-10",
+      "document_sha256": "dc637bf692cbfba7c355e6d64235bb820529c45ea41f3eee1f39b8ddc13e4ca0",
+      "evidence_id": "evidence:b147062cdfa4abbb",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": ", diffusion coefficient) of a reference CG-MD simulations",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:c9e3c00bd86b488f",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-15",
+      "document_sha256": "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e",
+      "evidence_id": "evidence:9378fb84bf6f3ba1",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "We demonstrate that the effective pairwise interactions between two spherical PGNs can be derived from PMFs evaluated by varying their radial distance under dilation/ compression deformations of a unit cell in our chemistryspecific CG-MD simulations",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:d38542a089964e3c",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-18",
+      "document_sha256": "a53d4b922bc6b3bb962f60b9a17d0a9f57964b90e129a1fa22eb1bd32b4ddbd4",
+      "evidence_id": "evidence:33cd2a9e6d727a06",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "coarse-grained molecular dynamics (CG-MD) merges clusters of atoms into larger, coarse beads",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:99ef9d0722b04a22",
+      "source_record": null,
+      "tree_node_id": "0003"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "coarse-grained molecular dynamics",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/MolecularDynamics",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:ca311497653db407",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedMolecularDynamics",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

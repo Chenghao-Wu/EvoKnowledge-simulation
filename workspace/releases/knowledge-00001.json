@@ -1,0 +1,445 @@
+{
+  "added": [
+    "claim:01003d126de6d783",
+    "claim:125fc64786909b39",
+    "claim:12990fe8184000d3",
+    "claim:1acc5a4ebf5cb3cc",
+    "claim:201708739bf3bd0a",
+    "claim:22993be1f31f9c0d",
+    "claim:26196a5820c57e7a",
+    "claim:371d8532cea12d7b",
+    "claim:3b7790e91325dc17",
+    "claim:3c72208358cfd06f",
+    "claim:47823a3a90579693",
+    "claim:4a64acdde687022c",
+    "claim:55c67fe01350752e",
+    "claim:568650fd6d8dc7b8",
+    "claim:71816603ae6a08a2",
+    "claim:718a388c7701fd25",
+    "claim:740047048d40545f",
+    "claim:74028f1cf4e1056d",
+    "claim:772a8090a797e744",
+    "claim:79f70c8bbc45c8d5",
+    "claim:7a26e53df4ad6256",
+    "claim:7aa90ef10f677513",
+    "claim:7b593c3f29a7b941",
+    "claim:8b6d75a4557bc9d6",
+    "claim:906eb972ee757169",
+    "claim:936cdf96009dd6b1",
+    "claim:937fa3a26759739a",
+    "claim:958c3c330022f982",
+    "claim:95fba744edaae924",
+    "claim:998060613e86b032",
+    "claim:9ffa4bd6fcc06a26",
+    "claim:a3614547417393d0",
+    "claim:a6ee84ae2e7fff99",
+    "claim:a94ecfdb65a70df4",
+    "claim:ac1b57ceff37d07f",
+    "claim:b37d54e9c9520e9b",
+    "claim:b3ecc0fa87ae8bcd",
+    "claim:b41f4a317a7e6890",
+    "claim:b831641f617f1d3e",
+    "claim:bcad1e2b2d3370cc",
+    "claim:bfe94f607fc82a4e",
+    "claim:c12890d4b122a122",
+    "claim:c8065c77451f6f8f",
+    "claim:c841f25cea42bfca",
+    "claim:c9f756456515eb4e",
+    "claim:cd72d1fc393fc88d",
+    "claim:cf7720930b1f96cf",
+    "claim:d11f4ea6d5f1a16a",
+    "claim:d12e5d3039b87fbb",
+    "claim:dc77e04dc58cb2f5",
+    "claim:dd43b266c8f97735",
+    "claim:e63f423911a39a82",
+    "claim:e779ab9982cc6021",
+    "claim:ef690b0e19417a9c",
+    "claim:f149bdecf24a8309",
+    "claim:f270b43b2e328d0d",
+    "claim:f2a3aa2a9b0588d0",
+    "claim:f58b47a8ca7b5d5b",
+    "claim:f6d9317f8e77317d",
+    "claim:fcbee685a522f88e",
+    "claim:ff5ff389827c060b"
+  ],
+  "checks": {
+    "claim:01003d126de6d783": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:125fc64786909b39": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:12990fe8184000d3": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:1acc5a4ebf5cb3cc": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:201708739bf3bd0a": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:22993be1f31f9c0d": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:26196a5820c57e7a": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:371d8532cea12d7b": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:3b7790e91325dc17": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:3c72208358cfd06f": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:47823a3a90579693": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:4a64acdde687022c": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:55c67fe01350752e": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:568650fd6d8dc7b8": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:71816603ae6a08a2": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:718a388c7701fd25": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:740047048d40545f": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:74028f1cf4e1056d": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:772a8090a797e744": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:79f70c8bbc45c8d5": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:7a26e53df4ad6256": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:7aa90ef10f677513": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:7b593c3f29a7b941": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:8b6d75a4557bc9d6": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:906eb972ee757169": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:936cdf96009dd6b1": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:937fa3a26759739a": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:958c3c330022f982": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:95fba744edaae924": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:998060613e86b032": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:9ffa4bd6fcc06a26": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:a3614547417393d0": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:a6ee84ae2e7fff99": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:a94ecfdb65a70df4": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:ac1b57ceff37d07f": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:b37d54e9c9520e9b": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:b3ecc0fa87ae8bcd": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:b41f4a317a7e6890": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:b831641f617f1d3e": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:bcad1e2b2d3370cc": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:bfe94f607fc82a4e": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:c12890d4b122a122": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:c8065c77451f6f8f": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:c841f25cea42bfca": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:c9f756456515eb4e": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:cd72d1fc393fc88d": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:cf7720930b1f96cf": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:d11f4ea6d5f1a16a": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:d12e5d3039b87fbb": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:dc77e04dc58cb2f5": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:dd43b266c8f97735": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:e63f423911a39a82": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:e779ab9982cc6021": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:ef690b0e19417a9c": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:f149bdecf24a8309": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:f270b43b2e328d0d": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:f2a3aa2a9b0588d0": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:f58b47a8ca7b5d5b": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:f6d9317f8e77317d": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:fcbee685a522f88e": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    },
+    "claim:ff5ff389827c060b": {
+      "provenance": true,
+      "semantic": true,
+      "shacl": true,
+      "structure": true
+    }
+  },
+  "digests": {
+    "claims": "53440eec564a7cb4191b0b587a15dbae74fccd86c10bc42c5b9308b28e14fd16",
+    "evidence": "06842501cc107caa87c7ba07f58325fe33aa23f357458472d9c670b016fa17ad"
+  },
+  "index_revision": 3,
+  "kind": "knowledge",
+  "merged_evidence": [],
+  "ontology_version": "0.3.0",
+  "operator": "pull request",
+  "published_at": "2026-12-25T01:05:46+11:00",
+  "returned_to_review": [],
+  "revision": 1
+}

@@ -1,0 +1,112 @@
+{
+  "alt_labels": [
+    "PMF"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "The effective free-energy landscape between molecules, commonly obtained by Boltzmann inversion of the radial distribution function.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-04",
+      "document_sha256": "05696ef7e348f302a8ee491d61106df81f8fe124f9ca6a180c728ef68d5efa3a",
+      "evidence_id": "evidence:0e225073da077ab8",
+      "page_number": 8,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The PMF $U_{\\mathrm{PMF}}(r)$ can be computed via Boltzmann inversion of the radial distribution functions",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:09c288dc5ac642d3",
+      "source_record": null,
+      "tree_node_id": "0006"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-15",
+      "document_sha256": "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e",
+      "evidence_id": "evidence:439fdd65a8ca7915",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "the effective interaction between particles is termed the PMF, which is basically the free energy along a certain reaction",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:bfdc37bc5e6f4272",
+      "source_record": null,
+      "tree_node_id": "0005"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-15",
+      "document_sha256": "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e",
+      "evidence_id": "evidence:d33941cd52d0f0cb",
+      "page_number": 5,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "matrix-free PGNs in which point particles interact with PMFs that are systematically derived from fine-grained models with explicit grafts",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:6a1860a4f6514895",
+      "source_record": null,
+      "tree_node_id": "0005"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "potential of mean force",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/FreeEnergy",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:245c4689730528ee",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PotentialOfMeanForce",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

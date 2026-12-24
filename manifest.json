@@ -9,11 +9,77 @@
     "tree_navigation": true
   },
   "claim_schema": {
-    "allowed_units": {},
+    "allowed_units": {
+      "https://purls.helmholtz-metadaten.de/asmo/Pressure": [
+        "Pa",
+        "MPa",
+        "bar",
+        "atm",
+        "LJ"
+      ],
+      "https://purls.helmholtz-metadaten.de/asmo/StrainRate": [
+        "1/fs",
+        "1/ps",
+        "1/ns",
+        "1/s",
+        "LJ"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#AutocorrelationFunction": [
+        "1"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CompressibilityFactor": [
+        "mol/kJ"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoordinationNumber": [
+        "1"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#HoppingFrequency": [
+        "1/ps",
+        "1/ns",
+        "LJ"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#MeanSquareDisplacement": [
+        "nm2",
+        "angstrom2",
+        "LJ",
+        "DPD"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PairDistributionFunction": [
+        "1"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#RepulsionParameter": [
+        "DPD"
+      ]
+    },
     "functional_predicates": [],
-    "required_conditions": {}
+    "quantity_classes": [
+      "https://purls.helmholtz-metadaten.de/asmo/PhysicalQuantity",
+      "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty",
+      "https://purls.helmholtz-metadaten.de/asmo/SimulationParameter"
+    ],
+    "required_conditions": {
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#AutocorrelationFunction": [
+        "method",
+        "temperature",
+        "time"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoordinationNumber": [
+        "method",
+        "temperature"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#MeanSquareDisplacement": [
+        "method",
+        "temperature",
+        "time"
+      ],
+      "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PairDistributionFunction": [
+        "method",
+        "temperature",
+        "distance"
+      ]
+    }
   },
-  "description": "Molecular simulation: papers on methods, models and force fields (2021-2026), prepared for an ontology.",
+  "description": "Molecular simulation: methods, models, force fields and parameters. An ontology built on ASMO, with terms and facts from papers (2021-2026).",
   "document_catalog": "documents/catalog.jsonl",
   "domain": "molecular simulation methods and applications: molecular dynamics, dissipative particle dynamics, hybrid particle-field and slip-spring models, coarse-graining, force fields, machine-learning interatomic potentials, DFT",
   "evidence_graph": "evidence/provenance.trig",
@@ -46,7 +112,12 @@
   },
   "name": "Molecular simulation",
   "namespaces": {
-    "ext": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#"
+    "asmo": "https://purls.helmholtz-metadaten.de/asmo/",
+    "cmso": "http://purls.helmholtz-metadaten.de/cmso/",
+    "emmo": "https://w3id.org/emmo#",
+    "ent": "https://w3id.org/evoknowledge/c/molecular-simulation/entity/",
+    "ext": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#",
+    "mdo": "https://w3id.org/mdo/calculation/"
   },
   "ontology_profiles": {
     "core": {
@@ -62,7 +133,20 @@
       "prefix": "ext",
       "writable": false
     },
-    "imports": []
+    "imports": [
+      {
+        "format": "rdfxml",
+        "id": "asmo",
+        "imported_at": "2026-12-25T01:05:44+11:00",
+        "license": "CC BY 4.0",
+        "merged": true,
+        "namespace": "https://purls.helmholtz-metadaten.de/asmo/",
+        "path": "ontology/imports/asmo/0.3.0.owl",
+        "sha256": "c53f4d442bdd5a4e54fe998ffcefcae287ff2e903424b154c90f1935ce897806",
+        "source_uri": "https://github.com/OCDO/asmo/tree/33e1a529d90eea83952bd0d6d2c2ff141ebfcce3",
+        "version": "0.3.0"
+      }
+    ]
   },
   "protocol_version": "0.1",
   "provenance": {
@@ -101,16 +185,230 @@
   },
   "state": {
     "index_revision": 3,
-    "knowledge_revision": 0,
-    "ontology_version": "0.1.0"
+    "knowledge_revision": 1,
+    "ontology_version": "0.3.0"
   },
   "summary_ref": "summary.md",
   "vectree_index": "vectree/index_manifest.json",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "vocabulary": {
-    "class_count": 0,
-    "data_properties": [],
-    "key_classes": [],
-    "object_properties": []
+    "class_count": 142,
+    "data_properties": [
+      {
+        "datatype": "xsd:dateTime",
+        "iri": "http://www.w3.org/ns/prov#endedAtTime"
+      },
+      {
+        "datatype": "xsd:dateTime",
+        "iri": "http://www.w3.org/ns/prov#startedAtTime"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasAddend"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasBase"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasDifference"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasDividend"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasDivisor"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasExponent"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasFactor"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasMinuend"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasProduct"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasQuotient"
+      },
+      {
+        "datatype": "xsd:anyURI",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasReference"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasSubtrahend"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasSum"
+      },
+      {
+        "datatype": "xsd:float",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasValue"
+      }
+    ],
+    "key_classes": [
+      "ComputationalMethod",
+      "CalculatedProperty",
+      "PhysicalQuantity",
+      "Activity",
+      "InteratomicPotential",
+      "SimulationParameter",
+      "InputParameter",
+      "SimulationAlgorithm",
+      "Energy",
+      "ExchangeCorrelationEnergyFunctional",
+      "MathematicalOperation",
+      "StructureManipulation",
+      "Agent",
+      "MolecularDynamics",
+      "SpatialTransformation",
+      "CoarseGrainedModel",
+      "HybridFunctional",
+      "MachineLearningPotential",
+      "Simulation",
+      "Stress"
+    ],
+    "object_properties": [
+      {
+        "iri": "http://purls.helmholtz-metadaten.de/cmso/hasVector",
+        "range": "Vector"
+      },
+      {
+        "domain": "Agent",
+        "iri": "http://www.w3.org/ns/prov#actedOnBehalfOf",
+        "range": "Agent"
+      },
+      {
+        "domain": "Activity",
+        "iri": "http://www.w3.org/ns/prov#generated",
+        "range": "Entity"
+      },
+      {
+        "iri": "http://www.w3.org/ns/prov#influenced"
+      },
+      {
+        "domain": "Activity",
+        "iri": "http://www.w3.org/ns/prov#used",
+        "range": "Entity"
+      },
+      {
+        "domain": "Activity",
+        "iri": "http://www.w3.org/ns/prov#wasAssociatedWith",
+        "range": "Agent"
+      },
+      {
+        "domain": "Entity",
+        "iri": "http://www.w3.org/ns/prov#wasAttributedTo",
+        "range": "Agent"
+      },
+      {
+        "domain": "Entity",
+        "iri": "http://www.w3.org/ns/prov#wasDerivedFrom",
+        "range": "Entity"
+      },
+      {
+        "domain": "Entity",
+        "iri": "http://www.w3.org/ns/prov#wasGeneratedBy",
+        "range": "Activity"
+      },
+      {
+        "iri": "http://www.w3.org/ns/prov#wasInfluencedBy"
+      },
+      {
+        "domain": "Activity",
+        "iri": "http://www.w3.org/ns/prov#wasInformedBy",
+        "range": "Activity"
+      },
+      {
+        "domain": "ComputationalSample",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasCalculatedProperty",
+        "range": "CalculatedProperty"
+      },
+      {
+        "domain": "Activity",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasComputationalMethod",
+        "range": "ComputationalMethod"
+      },
+      {
+        "domain": "Simulation",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasInputParameter",
+        "range": "InputParameter"
+      },
+      {
+        "domain": "Activity",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasInteratomicPotential",
+        "range": "InteratomicPotential"
+      },
+      {
+        "domain": "Simulation",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasOutputParameter",
+        "range": "OutputParameter"
+      },
+      {
+        "domain": "SpatialTransformation",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasPlane",
+        "range": "Plane"
+      },
+      {
+        "domain": "EnergyCalculation",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasRelaxationDOF",
+        "range": "RelaxationDOF"
+      },
+      {
+        "domain": "Shear",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasShearPlane",
+        "range": "Plane"
+      },
+      {
+        "domain": "Simulation",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasSimulationParameter"
+      },
+      {
+        "domain": "Activity",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasStatisticalEnsemble",
+        "range": "StatisticalEnsemble"
+      },
+      {
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/hasUnit",
+        "range": "Unit"
+      },
+      {
+        "domain": "Simulation",
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/usesSimulationAlgorithm",
+        "range": "SimulationAlgorithm"
+      },
+      {
+        "iri": "https://purls.helmholtz-metadaten.de/asmo/wasCalculatedBy",
+        "range": "Activity"
+      },
+      {
+        "domain": "CoarseGrainedModel",
+        "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#isDerivedFrom",
+        "range": "Method"
+      },
+      {
+        "domain": "Entity",
+        "iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith",
+        "range": "Method"
+      },
+      {
+        "domain": "DensityFunctionalTheory",
+        "iri": "https://w3id.org/mdo/calculation/hasXCFunctional",
+        "range": "ExchangeCorrelationEnergyFunctional"
+      }
+    ]
   }
 }

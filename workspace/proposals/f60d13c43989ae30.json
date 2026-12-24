@@ -1,0 +1,115 @@
+{
+  "alt_labels": [
+    "PDF",
+    "RDF",
+    "g(r)",
+    "radial distribution function"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "The probability of finding a bead of one type at a given distance from a bead of another type, normalized to the bulk density.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-08",
+      "document_sha256": "f862478faf5b37fb86301931a743c13ed463361f0aa064a268a8d6798be2af7f",
+      "evidence_id": "evidence:0c063a1a9d6b5b88",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "(a) Pair distribution functions $g_{\\mathrm{AB}}(r)$ and (b) the coordination number $c_{\\mathrm{AB}}$ between A and B homopolymer beads of the uncompatibilized blends of $\\mathrm{A}_{60} / \\mathrm{B}_{60}$ (the chain length of A and B is equal to 60) with the repulsion parameter $\\alpha_{\\mathrm{AB}} = 26, 27, 28, 30, 35, 40,$ and 50",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:05cd05046e1d4b41",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-11",
+      "document_sha256": "e38f99be277eba81e60551df1307e477771f6cce28944ea8e85e309db938e9fd",
+      "evidence_id": "evidence:79074829c2700eab",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "$\\mathrm{Si}_3\\mathrm{B}_{0.6}\\mathrm{N}_{4.6},\\quad \\mathrm{Si}_3\\mathrm{B}_{1.5}\\mathrm{N}_{5.5}$ , and $\\mathrm{Si}_{3}\\mathrm{B}_{3}\\mathrm{N}_{7}$ have been characterized via pair distribution functions",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:d1f118c239ee412a",
+      "source_record": null,
+      "tree_node_id": "0007"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-19",
+      "document_sha256": "33932c09413dde3223d42b3f25f299eba42cb61603f0a91c662de8a286d191a7",
+      "evidence_id": "evidence:b39fd5d2268a7e39",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we studied the radial distribution functions $g(r)$ and the coordination number c(r",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:c901a04a37dc49ff",
+      "source_record": null,
+      "tree_node_id": "0005"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "pair distribution function",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:f60d13c43989ae30",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#PairDistributionFunction",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

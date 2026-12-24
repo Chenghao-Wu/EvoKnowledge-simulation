@@ -1,0 +1,114 @@
+{
+  "alt_labels": [
+    "KG model",
+    "KG polymer model",
+    "Kremer-Grest"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A bead-spring coarse-grained polymer model with excluded volume and bond interactions commonly used in molecular dynamics simulations.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-03",
+      "document_sha256": "fb82815d5b17b69896eec8eb7ee3f7adbe094b8f28601c469dd8f2c883abca66",
+      "evidence_id": "evidence:8a0ec70dab18285f",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we employed the standard Kremer−Grest model to describe the polymer chains",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:5f6ce15493f64db9",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-18",
+      "document_sha256": "a53d4b922bc6b3bb962f60b9a17d0a9f57964b90e129a1fa22eb1bd32b4ddbd4",
+      "evidence_id": "evidence:a368faabf3a3362e",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The Kremer–Grest model is employed with finitely extensive nonlinear elastic (FENE) chains",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:0cd3057cb9fa4cd9",
+      "source_record": null,
+      "tree_node_id": "0006"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-27",
+      "document_sha256": "3cfd31f3bbc65ff277abe77805e5e4c3c75149e220ecd9d71f00e3b358f99383",
+      "evidence_id": "evidence:881a97e16ed25661",
+      "page_number": 6,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "MD simulations used the standard Kremer-Grest model to describe the polymer systems",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:b1fcf6dda7cc40c3",
+      "source_record": null,
+      "tree_node_id": "0010"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "Kremer-Grest model",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#CoarseGrainedModel",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:c0f54af66941107a",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#KremerGrestModel",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

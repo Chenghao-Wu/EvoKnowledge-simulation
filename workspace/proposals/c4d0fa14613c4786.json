@@ -1,0 +1,94 @@
+{
+  "alt_labels": [
+    "is modelled with"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "Links a material or system to the model or simulation method used to study it.",
+  "domain_iri": "https://w3id.org/evoknowledge/core#Entity",
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:ee413625b1e4231e",
+      "page_number": 7,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "PE united-atom models of $C_{150} - C_{350}$ are simulated by all methods and longer chains $(C_{520} - C_{2600})$ are only simulated by hPF-MD simulations with and without slip-springs.",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:41f16ad6c5d44957",
+      "source_record": null,
+      "tree_node_id": "0014"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-22",
+      "document_sha256": "f2b1c0a22227cc304b4f6581612fb11ec6add7949168f3b1558768c9d2ca4399",
+      "evidence_id": "evidence:b9e0a62d6d80f36c",
+      "page_number": 6,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "We employed a PDMS system consisting of 100 chains, each with 11 monomers, for viscosity calculations at varying temperatures.",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:f9bde79e4f0d443f",
+      "source_record": null,
+      "tree_node_id": "0005"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "is simulated with",
+  "language": "en",
+  "operation": "add_object_property",
+  "parent_iri": null,
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:c4d0fa14613c4786",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#isSimulatedWith",
+  "published_in": "0.3.0",
+  "range_iri": "https://w3id.org/evoknowledge/core#Method",
+  "rationale": "As reviewed in the polymers cartridge.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

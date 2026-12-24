@@ -1,0 +1,95 @@
+{
+  "alt_labels": [
+    "NEMD",
+    "non-equilibrium molecular dynamics"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "Molecular dynamics of a system that a field, a gradient or a deformation keeps away from equilibrium, used to obtain transport coefficients and mechanical response.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-06",
+      "document_sha256": "374381526975b6a13eaff15661117b6cbf4ac3ef269d6fdfeac630ed07baf823",
+      "evidence_id": "evidence:99efb4f6d6901998",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "we have performed nonequilibrium molecular dynamics simulations (NEMD) to examine the heat transfer characteristics",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:a378413e71c74c43",
+      "source_record": null,
+      "tree_node_id": "0003"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-22",
+      "document_sha256": "f2b1c0a22227cc304b4f6581612fb11ec6add7949168f3b1558768c9d2ca4399",
+      "evidence_id": "evidence:f58c9a4b97e62f27",
+      "page_number": 4,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "To calculate the thermal conductivity from MD simulations, we perform Type II production runs of nonequilibrium molecular dynamics (NEMD)",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:c7c378bce6b048cb",
+      "source_record": null,
+      "tree_node_id": "0004"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "nonequilibrium molecular dynamics",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/MolecularDynamics",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:c0ec056beab88c05",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#NonequilibriumMolecularDynamics",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "Used in the papers, but not in ASMO.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

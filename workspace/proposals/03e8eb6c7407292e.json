@@ -1,0 +1,112 @@
+{
+  "alt_labels": [
+    "ACF"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A time-correlation function of a dynamic variable whose decay quantifies relaxation processes.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:e57f564463551a30",
+      "page_number": 3,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "bond and end-to-end vector reorientational autocorrelation functions in multiple ways",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:aeab396eb6ec457a",
+      "source_record": null,
+      "tree_node_id": "0009"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-05",
+      "document_sha256": "74d04f15476dbbece20a7acea3755f46be85f130b04fd573d40d0f6125316206",
+      "evidence_id": "evidence:cbf29d0b43606adb",
+      "page_number": 9,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Figure 8. Autocorrelation function of the knotted-to-unknotted interconversion C(t) in hPF simulations without (a) and with slip-springs",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:64bd078e551046dd",
+      "source_record": null,
+      "tree_node_id": "0014"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-01",
+      "document_sha256": "e7b27429ef31b5e855c11de803c764b4513a23fd158b02f373e77a8b11419d87",
+      "evidence_id": "evidence:d90c66ea843e1d1c",
+      "page_number": 11,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Introducing slip-springs restores correct polymer dynamics on almost all time scales as has been shown in the analysis of monomer MSDs and bond orientational autocorrelation functions",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:a5b3a494f0de4998",
+      "source_record": null,
+      "tree_node_id": "0016"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "autocorrelation function",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/CalculatedProperty",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:03e8eb6c7407292e",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#AutocorrelationFunction",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

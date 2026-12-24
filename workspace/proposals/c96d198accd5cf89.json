@@ -1,0 +1,112 @@
+{
+  "alt_labels": [
+    "α"
+  ],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "A DPD interaction parameter controlling the magnitude of the nonbonded repulsive force between two bead types.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-08",
+      "document_sha256": "f862478faf5b37fb86301931a743c13ed463361f0aa064a268a8d6798be2af7f",
+      "evidence_id": "evidence:899b9dcec0b9fce9",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "Here, we first investigate by DPD simulations the interfacial properties of uncompatibilized homopolymer blend systems as references and we study how the chain lengths, chain-length ratio, volume-fraction ratio, and the unlike DPD repulsion parameter α influence their interfacial tensions",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:abc75ae2e5bc4eeb",
+      "source_record": null,
+      "tree_node_id": "0001"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-12",
+      "document_sha256": "920ca32fd5c89985540eda585d1164afd3ae902a4a9f34a4ec2331e045f2e6bf",
+      "evidence_id": "evidence:9348e01b74da7f38",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The repulsion parameter $\\alpha_{ij}$ controls the magnitude of repulsion",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:72e4bfeb306b4a38",
+      "source_record": null,
+      "tree_node_id": "0004"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-19",
+      "document_sha256": "33932c09413dde3223d42b3f25f299eba42cb61603f0a91c662de8a286d191a7",
+      "evidence_id": "evidence:6dad65f693dc0e4b",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The repulsion parameter $\\alpha_{ij}$ determines the magnitude of repulsion of various bead types",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:2de16df18f6e469d",
+      "source_record": null,
+      "tree_node_id": "0003"
+    }
+  ],
+  "evidence_ids": [],
+  "label": "repulsion parameter",
+  "language": "en",
+  "operation": "add_class",
+  "parent_iri": "https://purls.helmholtz-metadaten.de/asmo/InputParameter",
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:c96d198accd5cf89",
+  "proposed_iri": "https://w3id.org/evoknowledge/c/molecular-simulation/ext#RepulsionParameter",
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO does not have it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": null
+}

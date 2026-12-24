@@ -1,0 +1,110 @@
+{
+  "alt_labels": [],
+  "base_ontology_version": "0.2.0",
+  "candidate_mappings": [],
+  "checks": {
+    "base_ontology_version": "0.2.0",
+    "checked_at": "2026-12-25T01:05:45+11:00",
+    "competency_questions": {
+      "note": "no competency questions defined",
+      "passed": true,
+      "results": []
+    },
+    "problems": [],
+    "semantic": {
+      "complete": true,
+      "completeness": "complete: HermiT decides consistency and class satisfiability for OWL 2 DL",
+      "consistent": true,
+      "elapsed_s": 0.22,
+      "engine_setting": "auto",
+      "explanations": [],
+      "java_available": true,
+      "reasoner": "HermiT (OWL 2 DL, bundled with owlready2)",
+      "status": "consistent",
+      "unsatisfiable_classes": []
+    },
+    "status": "checks_passed"
+  },
+  "definition": "The rate of change of strain with respect to time during deformation.",
+  "domain_iri": null,
+  "evidence": [
+    {
+      "bbox": null,
+      "document_id": "doc:pub-15",
+      "document_sha256": "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e",
+      "evidence_id": "evidence:d59aefc69809b9cc",
+      "page_number": 1,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "The strain-rate dependence of the mechanical work done is quantified to reveal that the interparticle potential",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:fb2837f6dd3640ff",
+      "source_record": null,
+      "tree_node_id": "0002"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-18",
+      "document_sha256": "a53d4b922bc6b3bb962f60b9a17d0a9f57964b90e129a1fa22eb1bd32b4ddbd4",
+      "evidence_id": "evidence:62f2a73d5c5e770c",
+      "page_number": 2,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "depends on parameters such as strain rate, nanoparticle size, grafting density, and chain length",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:99ef9d0722b04a22",
+      "source_record": null,
+      "tree_node_id": "0003"
+    },
+    {
+      "bbox": null,
+      "document_id": "doc:pub-15",
+      "document_sha256": "cc745fc60164877dda27a7f33104323a39a5dc5e9e42307369acaae42c759b9e",
+      "evidence_id": "evidence:1ac6c8be86dbd248",
+      "page_number": 8,
+      "printed_page": null,
+      "relation": "supports",
+      "selector": {
+        "exact": "the strain rate does affect the mechanical properties of polymeric materials due to their viscoelastic nature",
+        "kind": "text",
+        "prefix": null,
+        "suffix": null
+      },
+      "source_read_id": "read:f306bb94b5b4472a",
+      "source_record": null,
+      "tree_node_id": "0006"
+    }
+  ],
+  "evidence_ids": [],
+  "label": null,
+  "language": "en",
+  "operation": "change_definition",
+  "parent_iri": null,
+  "previous_definition": null,
+  "proposal_id": "onto-proposal:bec39dbf9bb0edff",
+  "proposed_iri": null,
+  "published_in": "0.3.0",
+  "range_iri": null,
+  "rationale": "As reviewed in the polymers cartridge. ASMO has no definition for it.",
+  "review": [
+    {
+      "at": "2026-12-25T01:05:45+11:00",
+      "decision": "approve",
+      "note": "takes effect only if the pull request is merged; the reviewers are recorded on GitHub",
+      "reviewer": "pull request"
+    }
+  ],
+  "shape_ttl": null,
+  "status": "published",
+  "submitted_at": "2026-12-25T01:05:44+11:00",
+  "submitted_by": "claude-code",
+  "target_iri": "https://purls.helmholtz-metadaten.de/asmo/StrainRate"
+}
