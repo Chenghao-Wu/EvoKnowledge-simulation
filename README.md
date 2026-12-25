@@ -54,7 +54,8 @@ whether the science is right. An agent that proposes a change must not merge it.
 
 ## Licence
 
-[CC BY 4.0](LICENSE): you may use, share and change this cartridge if you give credit. This does not cover
+© 2026 Wu Research Group. Licensed under [CC BY 4.0](LICENSE): you may use, share and change this cartridge if you credit
+the Wu Research Group. This does not cover
 
 - the ontology it is built on, which keeps [its own licence](ontology/imports/README.md);
 - the quotes from papers, whose rights stay with their authors and publishers.
